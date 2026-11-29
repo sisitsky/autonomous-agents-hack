@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T12:59:50+00:00",
+  "run_at": "2026-11-29T14:07:54+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -51,7 +51,7 @@
       "status": "ok",
       "fetched": 44,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.5
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.8
+      "seconds": 0.4
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,7 +75,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 3.8
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 13,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.9
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",

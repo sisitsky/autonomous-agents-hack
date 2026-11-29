@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T22:50:10+00:00",
+  "run_at": "2026-11-29T23:49:13+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.3
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -51,7 +51,7 @@
       "status": "ok",
       "fetched": 44,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.3
+      "seconds": 1.1
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.7
+      "seconds": 0.6
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,7 +75,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.4
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",

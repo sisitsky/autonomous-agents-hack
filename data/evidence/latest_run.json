@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-30T08:49:05+00:00",
+  "run_at": "2026-11-30T10:25:00+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.4
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -43,7 +43,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.0
+      "seconds": 0.2
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -67,14 +67,14 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.7
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 2,
+      "new": 0,
       "seconds": 0.9
     },
     "edgar": {
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 13,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -94,32 +94,11 @@
       "seconds": 0.0
     }
   },
-  "new_items": [
-    {
-      "id": "arxiv:572861ab7f7eb164",
-      "source": "arxiv",
-      "type": "research",
-      "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection",
-      "url": "http://arxiv.org/abs/2611.37071v1",
-      "date": "2026-11-27",
-      "summary": "Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). These defenses may inspect untrusted text, restrict tool use, or sanitize tool outputs. However, existing defenses are predominantly designed and evaluated in isolation, leaving their behavior under composition poorly understood. In a defense stack, upstream defenses can alter the context or tools available to downstream checks, so a low attack success rate (ASR) can simply be a side effect of broken normal execution. Constructing reliable defense composition therefore requires identifying why compositional failures occur and how to repair them. In this paper, we present DefenseComposer to measure the effects of defense stacking and identify interactions t",
-      "first_seen": "2026-11-30T08:49:05+00:00"
-    },
-    {
-      "id": "arxiv:20a6cc2b10178349",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders",
-      "url": "http://arxiv.org/abs/2611.36866v1",
-      "date": "2026-11-27",
-      "summary": "Multimodal large language models (MLLMs) often hallucinate visual content absent from input images. Preference optimization is a common post-training approach to mitigate hallucinations, but existing preference signals often rely on LLM judges that can favor linguistic style over visual grounding. We thus introduce Modality-Aware Sparse Autoencoders (MA-SAE), an SAE architecture that separates vision-specific, text-specific, and cross-modal features to provide a visual grounding signal for preference labeling. By isolating modality-specific patterns, such as hedging and stylistic scaffolding, MA-SAE learns interpretable cross-modal features from which we derive a grounding score measuring how well a response is supported by the image. Using its grounding score for preference labeling, MA-S",
-      "first_seen": "2026-11-30T08:49:05+00:00"
-    }
-  ],
+  "new_items": [],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 2,
+    "new": 0,
     "store": 276
   }
 }

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-30T01:16:51+00:00",
+  "run_at": "2026-11-30T03:02:21+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.2
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.1
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.0
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 1.3
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -74,8 +74,8 @@
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 0,
-      "seconds": 0.5
+      "new": 5,
+      "seconds": 0.3
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -94,11 +94,62 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "arxiv:9090b0f0e7a8a072",
+      "source": "arxiv",
+      "type": "research",
+      "title": "LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark",
+      "url": "http://arxiv.org/abs/2611.35892v1",
+      "date": "2026-11-26",
+      "summary": "Despite remarkable progress in Large Vision-Language Models (LVLMs), visual hallucination evaluation remains predominantly focused on single-image scenarios, leaving multi-image contexts largely underexplored. In this work, we identify two key challenges in multi-image hallucination evaluation: (1) context-dependent hallucination patterns, where LVLMs are prone to content confusion across similar images in Uniform Image Contexts (UIC) but suffer from content interference across heterogeneous visual cues in Diverse Image Contexts (DIC); and (2) incomplete evaluation coverage, where traditional single-query methods struggle to evaluate multi-image understanding systematically across different subset sizes. To address these issues, we introduce LIVE, an LLM-assisted multi-Image Visual halluci",
+      "first_seen": "2026-11-30T03:02:21+00:00"
+    },
+    {
+      "id": "arxiv:521309d8239788d1",
+      "source": "arxiv",
+      "type": "research",
+      "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+      "url": "http://arxiv.org/abs/2611.35886v1",
+      "date": "2026-11-26",
+      "summary": "LLM agents act for users on content that other parties wrote. To act correctly, an agent must know who gave an instruction and what that party may do. However, the OpenClaw-lineage agent runtimes that we audit check only whether a message may reach the agent and pass each instruction to the model as plain text, so the model makes almost every authorization decision with insufficient evidence. We present SudoBench, a benchmark of 135 paired scenarios in three attack families: confused deputy, source-label indirect prompt injection, and scope-check indirect prompt injection. In each pair, one runtime field changes, and the same request must be executed in one half and refused in the other. A pair passes only if the model is correct on both halves. Across ten frontier LLMs, models fail in bot",
+      "first_seen": "2026-11-30T03:02:21+00:00"
+    },
+    {
+      "id": "arxiv:23f07b3abfdab94a",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+      "url": "http://arxiv.org/abs/2611.35273v1",
+      "date": "2026-11-25",
+      "summary": "A potential connection between creativity and hallucinations in large language models has been previously discussed, but their relationship is still not well understood and current evidence is primarily correlational. In this work, we study this question using mechanistic interpretability and targeted internal interventions. We localize components associated with creativity by predicting creativity metrics across established creativity benchmarks. We then intervene on these components and measure the resulting changes in factuality benchmarks. Across settings, we observe a component-level trade-off: selectively attenuating a small subset of creativity-linked components reduces creativity metrics while improving factual performance under fixed decoding. These results provide intervention-ba",
+      "first_seen": "2026-11-30T03:02:21+00:00"
+    },
+    {
+      "id": "arxiv:42c8eef23b217fdc",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration",
+      "url": "http://arxiv.org/abs/2611.35167v1",
+      "date": "2026-11-25",
+      "summary": "We argue that calibration should become a primary evaluation and optimization target for large language models (LLMs). Failures typically studied in isolation, from confident hallucinations and homogenized outputs to inappropriate refusals, can all be understood as different facets of miscalibration. We propose a unified framework distinguishing four types: probabilistic, where generated samples fail to match a specified distribution; semantic, where confidence does not reflect correctness; distributional, where outputs underrepresent the range of valid responses; and metacognitive, where models misjudge their own competence. The stakes are particularly high in agentic settings, where miscalibrated decisions can affect subsequent actions and the outcome of an entire task. We argue that cal",
+      "first_seen": "2026-11-30T03:02:21+00:00"
+    },
+    {
+      "id": "arxiv:f7de9b15732d4d3b",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "url": "http://arxiv.org/abs/2611.35150v1",
+      "date": "2026-11-25",
+      "summary": "AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM",
+      "first_seen": "2026-11-30T03:02:21+00:00"
+    }
+  ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 0,
-    "store": 264
+    "new": 5,
+    "store": 269
   }
 }

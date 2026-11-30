@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-30T20:06:46+00:00",
+  "run_at": "2026-11-30T20:55:17+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.4
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -49,9 +49,9 @@
       "name": "CISA Known Exploited Vulnerabilities",
       "category": "security",
       "status": "ok",
-      "fetched": 42,
-      "new": 0,
-      "seconds": 0.3
+      "fetched": 44,
+      "new": 2,
+      "seconds": 0.7
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.6
+      "seconds": 1.3
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.7
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,7 +75,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.2
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 13,
       "new": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -94,11 +94,34 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "cisa_kev:19df78be7ac5c3ac",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-125160: TYPO3 TYPO3 CMS",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "date": "2026-11-30",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "ai_related": false,
+      "first_seen": "2026-11-30T20:55:17+00:00"
+    },
+    {
+      "id": "cisa_kev:57feb97f74d9bc22",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "date": "2026-11-30",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "ai_related": false,
+      "first_seen": "2026-11-30T20:55:17+00:00"
+    }
+  ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 0,
-    "store": 276
+    "new": 2,
+    "store": 278
   }
 }

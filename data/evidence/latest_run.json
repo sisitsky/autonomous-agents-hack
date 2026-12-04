@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T21:55:32+00:00",
+  "run_at": "2026-12-04T22:56:36+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.2
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.2
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -51,7 +51,7 @@
       "status": "ok",
       "fetched": 47,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 1.2
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 0.7
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,15 +75,15 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.5
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
       "category": "disclosure",
       "status": "ok",
-      "fetched": 12,
-      "new": 0,
-      "seconds": 0.3
+      "fetched": 13,
+      "new": 1,
+      "seconds": 0.6
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -94,11 +94,22 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "edgar:13a6ac459a3a5089",
+      "source": "edgar",
+      "type": "disclosure",
+      "title": "10-Q Snowflake Inc.  (SNOW)  (CIK 0001640147): AI hallucination risk disclosure",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000051",
+      "date": "2026-12-04",
+      "summary": "10-Q filed 2026-12-04 by Snowflake Inc. (SNOW) (CIK 0001640147)",
+      "first_seen": "2026-12-04T22:56:36+00:00"
+    }
+  ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 0,
-    "store": 328
+    "new": 1,
+    "store": 329
   }
 }

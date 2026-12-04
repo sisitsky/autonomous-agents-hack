@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T18:06:13+00:00",
+  "run_at": "2026-12-04T19:13:42+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.5
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -43,15 +43,15 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
       "category": "security",
       "status": "ok",
-      "fetched": 44,
-      "new": 0,
-      "seconds": 0.4
+      "fetched": 47,
+      "new": 3,
+      "seconds": 0.3
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.1
+      "seconds": 0.9
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,7 +75,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.4
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -94,11 +94,45 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "cisa_kev:21630808209232f7",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-139934: Microsoft Azure API Management (APIM)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "date": "2026-12-04",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "ai_related": false,
+      "first_seen": "2026-12-04T19:13:42+00:00"
+    },
+    {
+      "id": "cisa_kev:5be544d589e4890e",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-80325: Ping Identity PingIDM",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "date": "2026-12-04",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "ai_related": false,
+      "first_seen": "2026-12-04T19:13:42+00:00"
+    },
+    {
+      "id": "cisa_kev:9fe17939d5576b7a",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-80326: Ping Identity PingIDM",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "date": "2026-12-04",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "ai_related": false,
+      "first_seen": "2026-12-04T19:13:42+00:00"
+    }
+  ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 0,
-    "store": 325
+    "new": 3,
+    "store": 328
   }
 }

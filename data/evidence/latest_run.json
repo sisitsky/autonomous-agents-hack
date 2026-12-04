@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-03T23:49:00+00:00",
+  "run_at": "2026-12-04T02:17:25+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -49,7 +49,7 @@
       "name": "CISA Known Exploited Vulnerabilities",
       "category": "security",
       "status": "ok",
-      "fetched": 45,
+      "fetched": 44,
       "new": 0,
       "seconds": 0.3
     },
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.4
+      "seconds": 1.2
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,15 +67,15 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 0.7
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 0,
-      "seconds": 0.8
+      "new": 6,
+      "seconds": 0.6
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -94,11 +94,72 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "arxiv:974254c4e5f8cd5d",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "url": "http://arxiv.org/abs/2612.04936v1",
+      "date": "2026-12-03",
+      "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contr",
+      "first_seen": "2026-12-04T02:17:25+00:00"
+    },
+    {
+      "id": "arxiv:a9fe839acb01ce4a",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation",
+      "url": "http://arxiv.org/abs/2612.04920v1",
+      "date": "2026-12-03",
+      "summary": "On-policy self-distillation (OPSD) has recently emerged as a popular post-training method for large language models (LLMs). However, when applied directly to thinking models with long chain-of-thought reasoning, it exhibits several critical issues, particularly performance degradation, reference hallucination, and suppressed reconsideration. We identify an activation offset in the OPSD-trained student whose removal mitigates these issues, and show how to measure it: when the student and its original base model are run on a small set of shared prefixes, each consisting of a held-out question followed by a pre-written answer, their averaged residual streams over a fixed token span differ mainly by one common offset vector per layer that is independent of the question. We propose recentering,",
+      "first_seen": "2026-12-04T02:17:25+00:00"
+    },
+    {
+      "id": "arxiv:2b0b29b317dafce1",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+      "url": "http://arxiv.org/abs/2612.04847v1",
+      "date": "2026-12-03",
+      "summary": "Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning user input, retrieval pipelines, tool outputs, and persistent memory, and develop a structured taxonomy of attack vectors. We conduct a controlled empirical evaluation across three system architectures (chatbot, retrieval-augmented system, autonomous agent) and three major LLM families (GPT-4, Claude 3.5 Sonnet, Gemini 1.5 Pro), totaling 2,100 trials (N=50 per configuration). Results show a monotonic increase in attack success as system autono",
+      "first_seen": "2026-12-04T02:17:25+00:00"
+    },
+    {
+      "id": "arxiv:d8acc9c043378b1d",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines",
+      "url": "http://arxiv.org/abs/2612.04649v1",
+      "date": "2026-12-02",
+      "summary": "Indirect prompt injections pose a security risk due to their ability to enter an agent's context and propagate between agents, resulting in unauthorized tool calls. We argue that presence, propagation, and execution constitute distinct attack phases. Existing attack-success metrics fail to distinguish among these phases and may therefore be misleading. This work tests whether a probe that identifies the presence of an injection reliably predicts execution. We conduct a factorial analysis of Qwen3-32B in a pipeline consisting of a planner, worker, and executor, using a simulated tool, covering 108 injected trajectories drawn from 27 documents, alongside matched clean trajectories. A third hop cuts execution roughly threefold in Qwen3-32B without diminishing propagation. The executor does no",
+      "first_seen": "2026-12-04T02:17:25+00:00"
+    },
+    {
+      "id": "arxiv:8e1ec222c7b00705",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them",
+      "url": "http://arxiv.org/abs/2612.04580v1",
+      "date": "2026-12-02",
+      "summary": "Security benchmarks for AI agents report how often attacks succeed, and graders decide whether each attack worked. We ask whether those verdicts survive independent evidence of the attacker's intended effect, and whether stricter checking changes the decisions built on them. We make three contributions. First, we systematize what security graders inspect, from an agent's words to an attributable effect, and we place published same-item grader contrasts on that ladder. Second, we replay the released episodes of two prompt-injection benchmarks written by different groups in their own simulators, and we audit their verdicts against independent specifications of each attacker goal. Third, we evaluate the benchmarks' graders, existing audits and language-model judges against decisions fixed in ",
+      "first_seen": "2026-12-04T02:17:25+00:00"
+    },
+    {
+      "id": "arxiv:53f32eeb66c698b3",
+      "source": "arxiv",
+      "type": "research",
+      "title": "When Text Lies, Patches Don't: Jacobian Lenses for Object Hallucination Detection in Multimodal LLMs",
+      "url": "http://arxiv.org/abs/2612.04517v1",
+      "date": "2026-12-02",
+      "summary": "While Multimodal Large Language Models (MLLMs) exhibit remarkable capabilities, they remain prone to hallucinating nonexistent objects when describing visual scenes. A natural approach to detect such hallucinations is to inspect intermediate hidden states via representation lenses to verify whether a generated object is genuinely supported by visual evidence. However, existing approaches fail when applied to visual tokens, which are typically masked from the language-modeling loss during training and follow a distribution misaligned with that of textual tokens. In this work, we decode intermediate visual representations by introducing a closed-form Jacobian lens that maps visual tokens to the vocabulary space by computing the sensitivity of supervised textual outputs with respect to interm",
+      "first_seen": "2026-12-04T02:17:25+00:00"
+    }
+  ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 0,
-    "store": 312
+    "new": 6,
+    "store": 318
   }
 }

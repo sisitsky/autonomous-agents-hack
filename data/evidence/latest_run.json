@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T12:06:34+00:00",
+  "run_at": "2026-12-04T13:27:44+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.0
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.0
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -43,7 +43,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.1
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -51,15 +51,16 @@
       "status": "ok",
       "fetched": 44,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
       "category": "security",
-      "status": "ok",
+      "status": "error",
+      "error": "HTTP Error 403: rate limit exceeded",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.1
+      "seconds": 0.1
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,15 +68,16 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
-      "status": "ok",
-      "fetched": 15,
+      "status": "error",
+      "error": "The read operation timed out",
+      "fetched": 0,
       "new": 0,
-      "seconds": 15.8
+      "seconds": 25.1
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +85,7 @@
       "status": "ok",
       "fetched": 12,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.6
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -96,7 +98,7 @@
   },
   "new_items": [],
   "totals": {
-    "sources_ok": 8,
+    "sources_ok": 6,
     "sources": 11,
     "new": 0,
     "store": 325

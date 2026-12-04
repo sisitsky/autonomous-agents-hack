@@ -1,66 +1,6 @@
 {
  "decisions": [
   {
-   "run_id": "20261122-222415",
-   "pr": 1,
-   "pr_url": "https://github.com/sisitsky/autonomous-agents-hack/pull/1",
-   "outcome": "approved",
-   "parameter": "perils.unauthorized_commitment.severity.tail.prob",
-   "source": "manual",
-   "strength": "moderate",
-   "event": "A (fictional) state appellate court held a retailer liable for refund promises",
-   "human_scale": 1.0,
-   "decided_at": "2026-11-22T23:02:53Z"
-  },
-  {
-   "run_id": "20261122-222415",
-   "pr": 1,
-   "pr_url": "https://github.com/sisitsky/autonomous-agents-hack/pull/1",
-   "outcome": "approved",
-   "parameter": "systemic.annual_prob",
-   "source": "mitre_atlas",
-   "strength": "weak",
-   "event": "Code to Deploy Destructive AI Agent Discovered in Amazon Q VS Code Extension",
-   "human_scale": 1.0,
-   "decided_at": "2026-11-22T23:02:53Z"
-  },
-  {
-   "run_id": "20261122-222415",
-   "pr": 1,
-   "pr_url": "https://github.com/sisitsky/autonomous-agents-hack/pull/1",
-   "outcome": "approved",
-   "parameter": "perils.prompt_injection.frequency.p_harm_given_failure",
-   "source": "mitre_atlas",
-   "strength": "weak",
-   "event": "Data Destruction via Indirect Prompt Injection Targeting Claude Computer-Use",
-   "human_scale": 1.0,
-   "decided_at": "2026-11-22T23:02:53Z"
-  },
-  {
-   "run_id": "20261122-222415",
-   "pr": 1,
-   "pr_url": "https://github.com/sisitsky/autonomous-agents-hack/pull/1",
-   "outcome": "approved",
-   "parameter": "perils.prompt_injection.frequency.p_harm_given_failure",
-   "source": "mitre_atlas",
-   "strength": "weak",
-   "event": "Data Exfiltration from Slack AI via Indirect Prompt Injection",
-   "human_scale": 1.0,
-   "decided_at": "2026-11-22T23:02:53Z"
-  },
-  {
-   "run_id": "20261122-222415",
-   "pr": 1,
-   "pr_url": "https://github.com/sisitsky/autonomous-agents-hack/pull/1",
-   "outcome": "approved",
-   "parameter": "perils.prompt_injection.frequency.p_harm_given_failure",
-   "source": "mitre_atlas",
-   "strength": "weak",
-   "event": "Financial Transaction Hijacking with M365 Copilot as an Insider",
-   "human_scale": 1.0,
-   "decided_at": "2026-11-22T23:02:53Z"
-  },
-  {
    "run_id": "20261122-234508",
    "pr": 3,
    "pr_url": "https://github.com/sisitsky/autonomous-agents-hack/pull/3",
@@ -98,20 +38,6 @@
   }
  ],
  "by_source": {
-  "manual": {
-   "approved": 1,
-   "edited": 0,
-   "rejected": 0,
-   "n": 1,
-   "acceptance": 1.0
-  },
-  "mitre_atlas": {
-   "approved": 4,
-   "edited": 0,
-   "rejected": 0,
-   "n": 4,
-   "acceptance": 1.0
-  },
   "nvd": {
    "approved": 2,
    "edited": 0,
@@ -128,18 +54,11 @@
   }
  },
  "by_strength": {
-  "moderate": {
-   "approved": 1,
-   "edited": 0,
-   "rejected": 0,
-   "n": 1,
-   "acceptance": 1.0
-  },
   "weak": {
-   "approved": 6,
+   "approved": 2,
    "edited": 0,
    "rejected": 0,
-   "n": 6,
+   "n": 2,
    "acceptance": 1.0
   },
   "strong": {
@@ -151,8 +70,6 @@
   }
  },
  "human_scale_by_parameter": {
-  "perils.unauthorized_commitment.severity.tail.prob": 1.0,
-  "systemic.annual_prob": 1.0,
   "perils.prompt_injection.frequency.p_harm_given_failure": 1.0,
   "perils.unauthorized_commitment.frequency.p_claim_given_harm": 1.0
  },

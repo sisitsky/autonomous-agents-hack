@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T06:04:06+00:00",
+  "run_at": "2026-12-04T07:25:36+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -7,8 +7,8 @@
       "category": "regulation",
       "status": "ok",
       "fetched": 20,
-      "new": 0,
-      "seconds": 0.5
+      "new": 1,
+      "seconds": 0.4
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.0
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.0
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.0
+      "seconds": 1.2
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,15 +67,15 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 0.4
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 2,
-      "seconds": 2.2
+      "new": 0,
+      "seconds": 3.0
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 12,
       "new": 0,
-      "seconds": 0.9
+      "seconds": 0.4
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -96,30 +96,21 @@
   },
   "new_items": [
     {
-      "id": "arxiv:c157e0020f1efca8",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-      "url": "http://arxiv.org/abs/2612.06243v1",
-      "date": "2026-12-03",
-      "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores are computed from watermarked token probabilities or from repeated generations that share the same watermark key, two settings that users of commercial APIs may face. Under SynthID and GumbelSoft, mean AUROC over models and datasets decreases by 0.05--0.09 for token-probability-based scorers and by 0.",
-      "first_seen": "2026-12-04T06:04:06+00:00"
-    },
-    {
-      "id": "arxiv:478e243ebc814566",
-      "source": "arxiv",
-      "type": "research",
-      "title": "On the use and limitations of large language models in historical scholarship",
-      "url": "http://arxiv.org/abs/2612.06215v1",
-      "date": "2026-12-03",
-      "summary": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) through a case study of GDR memory discourse and advocate a critical, use-specific engagement with LLMs.",
-      "first_seen": "2026-12-04T06:04:06+00:00"
+      "id": "federal_register:a4a27115c9920b15",
+      "source": "federal_register",
+      "type": "regulation",
+      "title": "Notice of the Rescission of Guidance Documents",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents",
+      "date": "2026-12-04",
+      "summary": "The Department of Education (Department) announces the rescission of the following 118 guidance documents because they are outdated or conflict with the law and presidential priorities.",
+      "agency": "Education Department",
+      "first_seen": "2026-12-04T07:25:36+00:00"
     }
   ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 2,
-    "store": 324
+    "new": 1,
+    "store": 325
   }
 }

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-05T07:13:28+00:00",
+  "run_at": "2026-12-05T08:55:18+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -7,8 +7,8 @@
       "category": "regulation",
       "status": "ok",
       "fetched": 20,
-      "new": 0,
-      "seconds": 0.2
+      "new": 1,
+      "seconds": 0.6
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.2
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.1
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.9
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.6
     },
     "arxiv": {
       "name": "arXiv",
@@ -80,11 +80,10 @@
     "edgar": {
       "name": "SEC EDGAR full-text search",
       "category": "disclosure",
-      "status": "error",
-      "error": "HTTP Error 500: Internal Server Error",
-      "fetched": 0,
+      "status": "ok",
+      "fetched": 10,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.4
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -95,11 +94,23 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "federal_register:49f98956897b74fc",
+      "source": "federal_register",
+      "type": "regulation",
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "date": "2026-12-07",
+      "summary": "",
+      "agency": "Securities and Exchange Commission",
+      "first_seen": "2026-12-05T08:55:18+00:00"
+    }
+  ],
   "totals": {
-    "sources_ok": 7,
+    "sources_ok": 8,
     "sources": 11,
-    "new": 0,
-    "store": 329
+    "new": 1,
+    "store": 330
   }
 }

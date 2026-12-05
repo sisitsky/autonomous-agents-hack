@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-05T05:07:57+00:00",
+  "run_at": "2026-12-05T07:13:28+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.5
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.4
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -43,7 +43,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.0
+      "seconds": 0.5
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,13 +75,14 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.9
+      "seconds": 0.6
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
       "category": "disclosure",
-      "status": "ok",
-      "fetched": 10,
+      "status": "error",
+      "error": "HTTP Error 500: Internal Server Error",
+      "fetched": 0,
       "new": 0,
       "seconds": 0.3
     },
@@ -96,7 +97,7 @@
   },
   "new_items": [],
   "totals": {
-    "sources_ok": 8,
+    "sources_ok": 7,
     "sources": 11,
     "new": 0,
     "store": 329

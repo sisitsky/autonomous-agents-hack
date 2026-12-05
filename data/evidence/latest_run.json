@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-05T20:52:29+00:00",
+  "run_at": "2026-12-05T21:50:20+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.0
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.4
+      "seconds": 1.9
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,7 +75,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.4
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 10,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",

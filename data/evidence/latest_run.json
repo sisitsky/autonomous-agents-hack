@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-05T14:11:55+00:00",
+  "run_at": "2026-12-05T15:49:12+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -51,7 +51,7 @@
       "status": "ok",
       "fetched": 46,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 3.3
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 1.1
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,7 +75,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 10,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 1.5
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",

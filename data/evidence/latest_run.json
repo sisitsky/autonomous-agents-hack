@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-07T01:13:00+00:00",
+  "run_at": "2026-12-07T03:00:24+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.3
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.3
+      "seconds": 1.7
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,15 +67,15 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.7
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 0,
-      "seconds": 4.1
+      "new": 4,
+      "seconds": 3.6
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 6,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -94,11 +94,52 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "arxiv:12c1317af444c740",
+      "source": "arxiv",
+      "type": "research",
+      "title": "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization",
+      "url": "http://arxiv.org/abs/2612.06880v1",
+      "date": "2026-12-04",
+      "summary": "LLM-assisted Bayesian optimization (BO) has shown promise for accelerating expensive black-box optimization by leveraging semantic and contextual knowledge that standard BO often ignores. Existing methods typically use LLMs to propose candidates, initialize the search, or provide preferences, but rarely validate or calibrate hypotheses against observations, potentially leaving hallucinated knowledge to undermine optimization performance and surrogate reliability. To address these challenges, we propose LIMBO, a BO framework that couples efficient search with optimization-oriented interpretability through a feedback loop: LLM-derived mechanism hypotheses are encoded as human-inspectable basis functions to construct the surrogate and accelerate cold-start search, while observations acquired ",
+      "first_seen": "2026-12-07T03:00:24+00:00"
+    },
+    {
+      "id": "arxiv:00e9af2639945ded",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL",
+      "url": "http://arxiv.org/abs/2612.06867v1",
+      "date": "2026-12-04",
+      "summary": "Recent LLM-based Text2SQL frameworks have achieved remarkable performance, yet their high inference latency and token costs pose significant barriers to practical deployment. Small open-source models offer a more cost-effective alternative, while they frequently suffer from inadequate schema grounding, leading to incorrect column-table associations and hallucinated schema elements. Existing approaches attempt to mitigate these issues through large-scale supervision, which however incurs expensive data construction and training overhead. Nevertheless, we argue that effective schema grounding and SQL generation can be learned more efficiently by leveraging properly designed data representations. To this end, we propose column-atomic binding as an aligned representation foundation for both da",
+      "first_seen": "2026-12-07T03:00:24+00:00"
+    },
+    {
+      "id": "arxiv:83782a0f48f70e6f",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Keeping the Image in Focus: Mitigating Visual Forgetting in LVLMs with Floating Visual Position Embeddings",
+      "url": "http://arxiv.org/abs/2612.06761v1",
+      "date": "2026-12-04",
+      "summary": "Chain-of-Thought reasoning has become a ubiquitous strategy for improving the performance of Large Language Models (LLMs) on complex tasks. However, its influence on Vision-Language Models (VLMs) is inconsistent across tasks, as long linguistic reasoning can deviate from the input visual information, potentially leading to hallucinations. We examine how the positions assigned to visual tokens affect grounding during generation. Since visual tokens are typically placed at the sequence prefix, autoregressive decoding gradually distances them from the generation step, which can weaken visual grounding and increase reliance on language priors. To this end, we introduce Floating Visual Position Embeddings (FVPE), which dynamically realigns the positions of visual tokens at each decoding step, k",
+      "first_seen": "2026-12-07T03:00:24+00:00"
+    },
+    {
+      "id": "arxiv:1984700cb6d0788d",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "url": "http://arxiv.org/abs/2612.06456v1",
+      "date": "2026-12-03",
+      "summary": "In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution can improve the factual consistency of large language models (LLMs). We propose Evidential Graph Reasoning, a Dempster-Shafer reasoner over knowledge-graph triples that (i) attributes graded support and refutation to each fact, (ii) fuses them through compositional soft-logic operators, and (iii) abstains and defers when the fused mass supports no ",
+      "first_seen": "2026-12-07T03:00:24+00:00"
+    }
+  ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 0,
-    "store": 330
+    "new": 4,
+    "store": 334
   }
 }

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-07T15:08:00+00:00",
+  "run_at": "2026-12-07T17:06:24+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -75,7 +75,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.7
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 6,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 0.4
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",

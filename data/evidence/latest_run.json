@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-07T20:34:26+00:00",
+  "run_at": "2026-12-07T22:02:05+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.4
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -50,8 +50,8 @@
       "category": "security",
       "status": "ok",
       "fetched": 46,
-      "new": 1,
-      "seconds": 0.2
+      "new": 0,
+      "seconds": 0.3
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 2.9
+      "seconds": 2.1
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +67,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 1.0
+      "seconds": 0.8
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,7 +75,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 6,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.9
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -94,23 +94,11 @@
       "seconds": 0.0
     }
   },
-  "new_items": [
-    {
-      "id": "cisa_kev:5a21bcf39a3924a2",
-      "source": "cisa_kev",
-      "type": "security",
-      "title": "CVE-2026-145693: Microsoft Exchange Server",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-      "date": "2026-12-07",
-      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-      "ai_related": false,
-      "first_seen": "2026-12-07T20:34:26+00:00"
-    }
-  ],
+  "new_items": [],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 1,
+    "new": 0,
     "store": 340
   }
 }

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-08T07:24:11+00:00",
+  "run_at": "2026-12-08T09:10:22+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -51,7 +51,7 @@
       "status": "ok",
       "fetched": 46,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -67,15 +67,16 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.6
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
-      "status": "ok",
-      "fetched": 15,
-      "new": 5,
-      "seconds": 0.6
+      "status": "error",
+      "error": "HTTP Error 429: Unknown Error",
+      "fetched": 0,
+      "new": 0,
+      "seconds": 0.3
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +84,7 @@
       "status": "ok",
       "fetched": 6,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.7
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -94,62 +95,11 @@
       "seconds": 0.0
     }
   },
-  "new_items": [
-    {
-      "id": "arxiv:a2f7a014d9f560a5",
-      "source": "arxiv",
-      "type": "research",
-      "title": "LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams",
-      "url": "http://arxiv.org/abs/2612.11563v1",
-      "date": "2026-12-07",
-      "summary": "Standard autoregressive language models bind memory, reasoning, and speech inside a single residual stream terminated by final layer normalization. In this paper we show that hallucination is not a memory-storage defect: even with 100%-accurate associative memory, confabulation is manufactured by single-stream normalized geometry. Curbing it requires pre-readout resonance and surround gating, surgical division into two asymmetric hemispheres, and offline chimeric dreams. Across 33 multi-seed ($n=3$) 4,000-step WSD runs (11 arms, 34M params) and 7 baselines in a 512-token, 10-session world with zero [IDK] token, LayerNorm erases the 21% to 48% radial norm deficit on unseen entities (post-LN 0.995 to 0.999) despite $99.96 \\pm 0.04$% to $100.00 \\pm 0.00$% Kanerva recall, inflating noise $1.29",
-      "first_seen": "2026-12-08T07:24:11+00:00"
-    },
-    {
-      "id": "arxiv:9e1a68d5102ef39d",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Keeping Safety Monitors When the Model Changes",
-      "url": "http://arxiv.org/abs/2612.11554v1",
-      "date": "2026-12-07",
-      "summary": "Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant persona. They are cheap to run and can give a signal before the model finishes replying, which makes them a practical runtime defence for deployed models. A team that relies on these usually scans for multiple behaviours, and each detector works only on the model it was trained on. When the team moves to a different model, for example a new release or a larger size, it has to train every detector again. This means extracting the new model's activations on every labelled set, and sometimes those texts are private or no longer available. We test whether translating the detectors is a viable alternative. A ridge regression b",
-      "first_seen": "2026-12-08T07:24:11+00:00"
-    },
-    {
-      "id": "arxiv:4134608760f20ec3",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
-      "url": "http://arxiv.org/abs/2612.11370v1",
-      "date": "2026-12-07",
-      "summary": "Model providers expose large language models (LLMs) as black boxes, through APIs that return little more than the model's output. This makes attacks such as jailbreaking, prompt injection, and model distillation more difficult and expensive. We show that decision models (DMs) that share a backbone with a provider's LLM are effective surrogates for these attacks. A DM responds to natural language questions by deciding between a user-defined set of options and providing a confidence score alongside its decision at a lower cost per query than LLMs. We present a newly emerging attack vector in which a black-box attacker is able to use a DM that shares a backbone with a target LLM as a surrogate model for attacking the target. Our results show that by integrating a decision model into existing ",
-      "first_seen": "2026-12-08T07:24:11+00:00"
-    },
-    {
-      "id": "arxiv:1fc6452ec0e7a158",
-      "source": "arxiv",
-      "type": "research",
-      "title": "NXDirection: Bringing the NX-bit to the Residual Stream",
-      "url": "http://arxiv.org/abs/2612.11013v1",
-      "date": "2026-12-07",
-      "summary": "Indirect prompt injection attacks exploit the absence of any enforced boundary between instructions and data in the shared token stream of a language model. We show that such a boundary is nevertheless encoded as a linear direction in the residual stream, recoverable by per-token difference-in-means on hidden states. Intervening on externally-sourced (untrusted) tokens at inference time, via forward-pass hooks at a small number of layers, yields a training-free defense against indirect prompt injection, which we call NXDirection by analogy to the NX-bit in operating-system memory. The defense relies only on token provenance to identify external-data spans, and assumes no knowledge of whether or where an injection appears within them; all external-data tokens are untrusted by construction. ",
-      "first_seen": "2026-12-08T07:24:11+00:00"
-    },
-    {
-      "id": "arxiv:2ca83e3125a374f8",
-      "source": "arxiv",
-      "type": "research",
-      "title": "When Verbalization Is Not Introspection: Causal Tests for Internal-State Reporting",
-      "url": "http://arxiv.org/abs/2612.07921v2",
-      "date": "2026-12-04",
-      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept. Under standard correlated training, all three models achieve near-perfect reporting accuracy and generalize across unseen layers, positions, and intervention strengths. However, this apparent success collapses under a \\emph{decorrelation} test in which prompt content conflic",
-      "first_seen": "2026-12-08T07:24:11+00:00"
-    }
-  ],
+  "new_items": [],
   "totals": {
-    "sources_ok": 8,
+    "sources_ok": 7,
     "sources": 11,
-    "new": 5,
+    "new": 0,
     "store": 355
   }
 }

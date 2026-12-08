@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-08T15:07:50+00:00",
+  "run_at": "2026-12-08T17:14:05+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.4
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.3
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -51,15 +51,16 @@
       "status": "ok",
       "fetched": 46,
       "new": 0,
-      "seconds": 0.8
+      "seconds": 0.2
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
       "category": "security",
-      "status": "ok",
+      "status": "error",
+      "error": "HTTP Error 403: rate limit exceeded",
       "fetched": 0,
       "new": 0,
-      "seconds": 2.0
+      "seconds": 0.2
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,7 +68,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 0.4
     },
     "arxiv": {
       "name": "arXiv",
@@ -75,7 +76,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +84,7 @@
       "status": "ok",
       "fetched": 6,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.7
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -96,7 +97,7 @@
   },
   "new_items": [],
   "totals": {
-    "sources_ok": 8,
+    "sources_ok": 7,
     "sources": 11,
     "new": 0,
     "store": 357

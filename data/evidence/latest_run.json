@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-08T09:10:22+00:00",
+  "run_at": "2026-12-08T11:01:48+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.2
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.5
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.5
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -43,7 +43,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -51,7 +51,7 @@
       "status": "ok",
       "fetched": 46,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -72,11 +72,10 @@
     "arxiv": {
       "name": "arXiv",
       "category": "research",
-      "status": "error",
-      "error": "HTTP Error 429: Unknown Error",
-      "fetched": 0,
-      "new": 0,
-      "seconds": 0.3
+      "status": "ok",
+      "fetched": 15,
+      "new": 2,
+      "seconds": 1.8
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -84,7 +83,7 @@
       "status": "ok",
       "fetched": 6,
       "new": 0,
-      "seconds": 0.7
+      "seconds": 0.6
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -95,11 +94,32 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "arxiv:97bddf2423dfbc3c",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+      "url": "http://arxiv.org/abs/2612.11636v1",
+      "date": "2026-12-07",
+      "summary": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs increasingly generate summaries that go beyond the literal source, including inferences and implicatures that are only partially grounded in it. The factual severity of such content can vary widely---from benign reasonable inferences to consequential distortions, and a binary label cannot distinguish between the two. We therefore propose a framework for quantifying hallucination severity along two interpretable dimensions: implausibility (how unreasonable a span is given the source or general knowledge) and impact (its potential to mislead or cause harm if assumed true). Applying this framework to o",
+      "first_seen": "2026-12-08T11:01:48+00:00"
+    },
+    {
+      "id": "arxiv:11410d5afb309e23",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Obfuscation as the Next Stage of Prompt Injections",
+      "url": "http://arxiv.org/abs/2612.11588v1",
+      "date": "2026-12-07",
+      "summary": "Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show that promptware will follow the same path. We build Dolos, an adversarial image that contains an obfuscated prompt injection targeted at an open model. The image appears benign until an attacker-chosen trigger phrase appears. The agent is then tricked into performing a malicious action, such as exfiltrating data. Compared to prior attacks, Dolos is similarly effective but significantly harder to reverse-engineer. A defender who holds the image, knows that it is malicious, and queries the targeted model recovers the payload in only 6% of cases, compared to 77-8",
+      "first_seen": "2026-12-08T11:01:48+00:00"
+    }
+  ],
   "totals": {
-    "sources_ok": 7,
+    "sources_ok": 8,
     "sources": 11,
-    "new": 0,
-    "store": 355
+    "new": 2,
+    "store": 357
   }
 }

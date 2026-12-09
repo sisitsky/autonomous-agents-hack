@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-09T03:39:04+00:00",
+  "run_at": "2026-12-09T17:50:06+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -7,7 +7,7 @@
       "category": "regulation",
       "status": "ok",
       "fetched": 20,
-      "new": 0,
+      "new": 3,
       "seconds": 0.4
     },
     "regulations_gov": {
@@ -49,9 +49,9 @@
       "name": "CISA Known Exploited Vulnerabilities",
       "category": "security",
       "status": "ok",
-      "fetched": 46,
-      "new": 0,
-      "seconds": 0.3
+      "fetched": 50,
+      "new": 4,
+      "seconds": 0.1
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -74,7 +74,7 @@
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 7,
+      "new": 6,
       "seconds": 0.4
     },
     "edgar": {
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 6,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -96,80 +96,147 @@
   },
   "new_items": [
     {
-      "id": "arxiv:3f4348d6c073403e",
-      "source": "arxiv",
-      "type": "research",
-      "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
-      "url": "http://arxiv.org/abs/2612.12681v1",
-      "date": "2026-12-08",
-      "summary": "Latent communication lets language-model agents exchange continuous representations directly, but removes the textual handoffs inspected by conventional text-based monitors. We introduce LatentShield, which combines a two-scale communication architecture with safety monitoring at decision boundaries. Rather than propagate latent states through an entire agent graph, we partition the workflow into Multi-Agent Decision Units (MDUs): agents communicate in latent space within each MDU, while only token-space messages cross MDU boundaries. Each MDU ends at a designated decision node. Immediately before that node generates the unit's token output, LatentShield reads the contributor latent trajectory and predicts the risk of harmful compliance. A trainable readout applies learned-query attention ",
-      "first_seen": "2026-12-09T03:39:04+00:00"
+      "id": "federal_register:f714fdbb77d6411b",
+      "source": "federal_register",
+      "type": "regulation",
+      "title": "Prediction Markets; Public Interest Determinations",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+      "date": "2026-12-09",
+      "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest, such that they may not be listed for trading or accepted for clearing on or through a CFTC-registered entity, as provided in the Commodity Exchange Act (\"CEA\" or \"Act\"). The amendments set out factors the Commission would apply in that determination and conform the process for that determination to the CEA. The Commission also is adopting amendments to the procedure for the Commission's determin",
+      "agency": "Commodity Futures Trading Commission",
+      "first_seen": "2026-12-09T17:50:06+00:00"
     },
     {
-      "id": "arxiv:1e820056c3c7753c",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Measuring the Mistakes: Evaluating Code Hallucinations in LLMs",
-      "url": "http://arxiv.org/abs/2612.12651v1",
-      "date": "2026-12-08",
-      "summary": "Large Language Models (LLMs) have shown strong capabilities in generating code from natural language, leading to their widespread adoption in modern software development through tools such as GitHub Copilot, Cursor, and Codex. However, these models are prone to generating code that often appears functional but deviates from the user's intended requirement, a phenomenon known as code hallucination. Previous works on code hallucination have primarily examined code generation tasks, leaving other coding tasks underexplored. In this work, we conduct a systematic study of code hallucinations across four coding tasks, including code generation, debugging, refactoring, and editing. Furthermore, to analyze model behavior across programming languages, we study hallucinations in three widely adopted",
-      "first_seen": "2026-12-09T03:39:04+00:00"
+      "id": "federal_register:45576a4e76607f63",
+      "source": "federal_register",
+      "type": "regulation",
+      "title": "Uniform Financial Institutions Rating System",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
+      "date": "2026-12-09",
+      "summary": "The Federal Financial Institutions Examination Council (FFIEC) is revising the Uniform Financial Institutions Rating System (UFIRS), commonly referred to as the CAMELS rating system. The revised framework will strengthen the link between CAMELS ratings and a financial institution's safety and soundness by focusing component and composite ratings on factors that materially affect an institution's financial condition and risk profile, and by improving the transparency of CAMELS ratings. The revised UFIRS is being published after consideration of comments received from the public.",
+      "agency": "Federal Financial Institutions Examination Council",
+      "first_seen": "2026-12-09T17:50:06+00:00"
     },
     {
-      "id": "arxiv:3db9456f77d71748",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens",
-      "url": "http://arxiv.org/abs/2612.12539v1",
-      "date": "2026-12-08",
-      "summary": "Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under indirect prompt injection, uncalibrated hallucinations instead of abstention on missing fields, and option-order bias across candidate labels. We present Nullspan, an open-weights dual-engine encoder framework for grounded structured extraction and probabilistic typed decisions in a single forward pass with zero generated output tokens across Python, JavaScript, and Browser WebAssembly ONNX. First, NullspanForExtraction (345.3M params; 331.1 MiB Int8 ONNX) augments ELECTRA-Large with a zero-initialized two-layer SchemaAdapter and five mult",
-      "first_seen": "2026-12-09T03:39:04+00:00"
+      "id": "federal_register:f7eeab4add64514d",
+      "source": "federal_register",
+      "type": "regulation",
+      "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+      "date": "2026-12-09",
+      "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufacturing Act of 2020,\" the EPA unintentionally established, among other provisions, leak repair requirements for refrigerant-containing appliances with a charge size of 15 pounds or more that contain a hydrofluorocarbon (HFC) or certain substitutes for HFCs. This final rule addresses an administrative petition and input received from industry and other interested parties relevant to the exemption. T",
+      "agency": "Environmental Protection Agency",
+      "first_seen": "2026-12-09T17:50:06+00:00"
     },
     {
-      "id": "arxiv:4b001d9c52d5bb62",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
-      "url": "http://arxiv.org/abs/2612.12500v1",
-      "date": "2026-12-08",
-      "summary": "LLM decompiler refiners rewrite noisy static-decompiler pseudocode into cleaner C, yet models trained with supervised cross-entropy or sparse unit tests often fail agreement on verifier-tested behaviour, hallucinate symbols, and silently erase memory-safety vulnerabilities (Crash Absence). We introduce Rosetta, a 3.4B-active rank-32 LoRA family on Inkling-2-Mini (Rosetta, zero-thinking Rosetta-Fast, and an optional blind repair loop Rosetta-Repair on the same weights) trained over free Ghidra 12.2 inputs via four-stage reinforcement learning (GSPO, privileged-teacher Decomp-SDPO, and KL-anchored GSPO) on 5,908 tasks with no duplicate or near-duplicate rows detected by our audit. Every rollout is graded inside a bubblewrap sandbox by a four-gate verifier combining differential fuzzing, Addr",
-      "first_seen": "2026-12-09T03:39:04+00:00"
+      "id": "cisa_kev:f98f6024b151f89d",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-142748: Microsoft .NET Framework",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "date": "2026-12-09",
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "ai_related": false,
+      "first_seen": "2026-12-09T17:50:06+00:00"
     },
     {
-      "id": "arxiv:1189da839e4465b5",
-      "source": "arxiv",
-      "type": "research",
-      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
-      "url": "http://arxiv.org/abs/2612.12436v1",
-      "date": "2026-12-08",
-      "summary": "Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, which derives the verdict on each tool call through guided step-by-step reasoning. Security rules prefilled by the server constrain the reasoning space, and fixed provenance questions guide the auditor in tracing the sources of the call arguments and trigger words before it outputs a four-level verdict. The auditor, Qwen3-8B fine-tuned with low-rank adaptation (LoRA), and a defense server together constitute SRGuard. On the seven AgentDojo and AgentDyn suites, against 11 baseline ",
-      "first_seen": "2026-12-09T03:39:04+00:00"
+      "id": "cisa_kev:07bf46a2a3a2a3a2",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-145717: F5 BIG-IP APM",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "date": "2026-12-09",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "ai_related": false,
+      "first_seen": "2026-12-09T17:50:06+00:00"
     },
     {
-      "id": "arxiv:66fae55b785de807",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
-      "url": "http://arxiv.org/abs/2612.12274v1",
-      "date": "2026-12-08",
-      "summary": "Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing unauthorized or unintended operations. This paper presents a layered authorization architecture that separates natural-language interpretation from device execution. Identity and household-role information remain under application control, and an external policy gate checks each proposed action against the authenticated user's permissions immediately before dispatch. We evaluate four local instruction-tuned models, Llama 3.2 3B, Mistral 7B Instruct v0.3, Qwen2 7B Instruct, and Qwen3 4B Instruct 2507, in 11,520 simulated trials covering di",
-      "first_seen": "2026-12-09T03:39:04+00:00"
+      "id": "cisa_kev:359c415ad453f82f",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-144435: F5 AI Guardrails and Red Team",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "date": "2026-12-09",
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "ai_related": true,
+      "first_seen": "2026-12-09T17:50:06+00:00"
     },
     {
-      "id": "arxiv:cd42fa63ae9e6ad7",
+      "id": "cisa_kev:165b6d24f0b73e86",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-131530: Cisco Secure Email Gateway",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "date": "2026-12-09",
+      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+      "ai_related": false,
+      "first_seen": "2026-12-09T17:50:06+00:00"
+    },
+    {
+      "id": "arxiv:bf1b7b45f572406c",
       "source": "arxiv",
       "type": "research",
-      "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
-      "url": "http://arxiv.org/abs/2612.11983v1",
-      "date": "2026-12-07",
-      "summary": "Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and decision-support settings. Existing hallucination detectors often depend on retrieval, repeated sampling, or external verification, increasing latency and deployment complexity. This paper tests whether factuality-relevant signals are already encoded in internal activations and can be read out with lightweight methods. We present a three-pillar multi-faceted empirical investigation --- predictive probing, exploratory neuron intervention analysis, and representational geometry --- using LLaMA-2-7B as a shared backbone across all three pillars. The predictive pillar trains compact MLP probes on final-layer summary features from LLaMA-2-",
-      "first_seen": "2026-12-09T03:39:04+00:00"
+      "title": "Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable",
+      "url": "http://arxiv.org/abs/2612.13280v1",
+      "date": "2026-12-08",
+      "summary": "US states publish early learning standards for preschool children largely as PDFs, each formatted differently, so they are unavailable as structured data. We describe a deployed LLM pipeline that converts these documents into one schema. The hardest part is the hierarchy: a standard only makes sense under its domain, strand, and sub-strand, and the clues to that structure (label words, code formats, number of levels) vary by state. One inexpensive model call infers each document's depth map (its nesting levels and how each looks on the page), then every element is classified by its position in that map, without state-specific code. On annotated excerpts from six states, recall is 1.000 at every level in the recorded run (at least 0.978 in repeats), and an audit of 297 detections finds one ",
+      "first_seen": "2026-12-09T17:50:06+00:00"
+    },
+    {
+      "id": "arxiv:2fc6615b73bcd4ea",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Agentic Parsing: Reading CSV Files the Way Humans Do",
+      "url": "http://arxiv.org/abs/2612.13274v1",
+      "date": "2026-12-08",
+      "summary": "CSV parsing typically works as follows: infer a dialect, identify a header, and decode records. However, real-world CSV files routinely violate the structural assumptions underlying this abstraction. Metadata blocks, hierarchical headers, schema drift, footnotes, and combinations of these errors break the CSV structure and lead to semantically incorrect tables. We therefore re-envision CSV parsing as a semantic reconstruction task: recovering the relational table implied by the evidence contained within a file. To this end, we introduce CSVStorm, a benchmark comprising 68 CSV files with realistic errors and one unpolluted control file. Unlike existing benchmarks that emphasize parser survival or partial cell overlap, CSVStorm measures exact, whole-table reconstruction against human-verifie",
+      "first_seen": "2026-12-09T17:50:06+00:00"
+    },
+    {
+      "id": "arxiv:fc921cdad7c1c3e8",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats",
+      "url": "http://arxiv.org/abs/2612.13226v1",
+      "date": "2026-12-08",
+      "summary": "Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable text concealed from human reviewers, Unicode and encoding evasions, multilingual adversarial content, or sensitive personal data. We present SECURERESUME, a finalized multi-layer architecture that places container validation, hidden-content analysis, normalized prompt-injection screening, language-aware controls, personally identifiable information (PII) redaction, and post-extraction guardrails around the generative model. The system",
+      "first_seen": "2026-12-09T17:50:06+00:00"
+    },
+    {
+      "id": "arxiv:677ecf52b18b6cc1",
+      "source": "arxiv",
+      "type": "research",
+      "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
+      "url": "http://arxiv.org/abs/2612.13085v1",
+      "date": "2026-12-08",
+      "summary": "Large Language Models (LLMs) have advanced the capabilities of Web Agents to handle complex tasks. However, acquiring high-quality scalable trajectory data remains a critical bottleneck for training these agents in dynamic web environments. Conventional human annotation is resource-intensive and inconsistent, while existing synthetic approaches suffer from task hallucination and noisy, stuck trajectories. To address these challenges, we propose WebLinker, a framework mirroring the human cognitive process of Discovery, Trial-and-Error, and Mastery. Specifically, (1) we first construct a skeletal State-Transition Graph by exploring the website to discover its main structure. (2) An experience-augmented loop is then employed to densify the graph through iterative trial-and-error. (3) To maste",
+      "first_seen": "2026-12-09T17:50:06+00:00"
+    },
+    {
+      "id": "arxiv:2e9b2f52e5e61b68",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Explainable Hallucination Detection for Critical Token Identification Based on Log-probs",
+      "url": "http://arxiv.org/abs/2612.12952v1",
+      "date": "2026-12-08",
+      "summary": "Hallucination scores for Large Language Model (LLM) outputs indicate whether a response is likely hallucinated, but do not explain why, i.e., a scalar score provides no insight into which tokens in the response drove that judgement. Prior work for hallucination detection used generation-time log-probabilities and evaluated feature importance only in aggregate, across an entire dataset. In our work, we show that hallucination assessment for an individual LLM response can be explained at the level of its own tokens, and the critical tokens that have primarily contributed to the hallucination decision can be identified. We identify such tokens by training a recurrent network to predict hallucination using generation-time log-probability features, and then we apply SHAP and LIME to the trained",
+      "first_seen": "2026-12-09T17:50:06+00:00"
+    },
+    {
+      "id": "arxiv:43abe4b4aff7eb73",
+      "source": "arxiv",
+      "type": "research",
+      "title": "A Rank-Level Attribution Analysis for Log-Prob-Based Hallucination Detection",
+      "url": "http://arxiv.org/abs/2612.12950v1",
+      "date": "2026-12-08",
+      "summary": "Many log-probability hallucination detectors take the top-k token log-probabilities as input, but which of these values they rely on is unknown. We study a recurrent detector whose input encodes the top-20 distribution twice: as log-probabilities and as differences between consecutive ranks. Across five seeds and six hallucination types, gradient-based attribution favours the differences, whereas test-time permutation favours the log-probabilities below rank 1. Because the two encodings are redundant, gradient-based rankings reflect local sensitivity rather than which inputs the detector needs. The top-1/top-2 margin, a common confidence measure, receives little weight under every measure.",
+      "first_seen": "2026-12-09T17:50:06+00:00"
     }
   ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 7,
-    "store": 364
+    "new": 13,
+    "store": 377
   }
 }

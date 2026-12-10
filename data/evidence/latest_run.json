@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-09T17:50:06+00:00",
+  "run_at": "2026-12-10T07:33:05+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -7,8 +7,8 @@
       "category": "regulation",
       "status": "ok",
       "fetched": 20,
-      "new": 3,
-      "seconds": 0.4
+      "new": 0,
+      "seconds": 0.1
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -43,15 +43,15 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.0
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
       "category": "security",
       "status": "ok",
-      "fetched": 50,
-      "new": 4,
-      "seconds": 0.1
+      "fetched": 48,
+      "new": 2,
+      "seconds": 0.2
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.4
+      "seconds": 1.0
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -67,15 +67,15 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 6,
-      "seconds": 0.4
+      "new": 7,
+      "seconds": 0.6
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -83,7 +83,7 @@
       "status": "ok",
       "fetched": 6,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.5
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -96,147 +96,102 @@
   },
   "new_items": [
     {
-      "id": "federal_register:f714fdbb77d6411b",
-      "source": "federal_register",
-      "type": "regulation",
-      "title": "Prediction Markets; Public Interest Determinations",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
-      "date": "2026-12-09",
-      "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest, such that they may not be listed for trading or accepted for clearing on or through a CFTC-registered entity, as provided in the Commodity Exchange Act (\"CEA\" or \"Act\"). The amendments set out factors the Commission would apply in that determination and conform the process for that determination to the CEA. The Commission also is adopting amendments to the procedure for the Commission's determin",
-      "agency": "Commodity Futures Trading Commission",
-      "first_seen": "2026-12-09T17:50:06+00:00"
-    },
-    {
-      "id": "federal_register:45576a4e76607f63",
-      "source": "federal_register",
-      "type": "regulation",
-      "title": "Uniform Financial Institutions Rating System",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
-      "date": "2026-12-09",
-      "summary": "The Federal Financial Institutions Examination Council (FFIEC) is revising the Uniform Financial Institutions Rating System (UFIRS), commonly referred to as the CAMELS rating system. The revised framework will strengthen the link between CAMELS ratings and a financial institution's safety and soundness by focusing component and composite ratings on factors that materially affect an institution's financial condition and risk profile, and by improving the transparency of CAMELS ratings. The revised UFIRS is being published after consideration of comments received from the public.",
-      "agency": "Federal Financial Institutions Examination Council",
-      "first_seen": "2026-12-09T17:50:06+00:00"
-    },
-    {
-      "id": "federal_register:f7eeab4add64514d",
-      "source": "federal_register",
-      "type": "regulation",
-      "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
-      "date": "2026-12-09",
-      "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufacturing Act of 2020,\" the EPA unintentionally established, among other provisions, leak repair requirements for refrigerant-containing appliances with a charge size of 15 pounds or more that contain a hydrofluorocarbon (HFC) or certain substitutes for HFCs. This final rule addresses an administrative petition and input received from industry and other interested parties relevant to the exemption. T",
-      "agency": "Environmental Protection Agency",
-      "first_seen": "2026-12-09T17:50:06+00:00"
-    },
-    {
-      "id": "cisa_kev:f98f6024b151f89d",
+      "id": "cisa_kev:2f67c1da66feaebf",
       "source": "cisa_kev",
       "type": "security",
-      "title": "CVE-2026-142748: Microsoft .NET Framework",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "title": "CVE-2026-23871: Meta Platforms WhatsApp",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
       "date": "2026-12-09",
-      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
       "ai_related": false,
-      "first_seen": "2026-12-09T17:50:06+00:00"
+      "first_seen": "2026-12-10T07:33:05+00:00"
     },
     {
-      "id": "cisa_kev:07bf46a2a3a2a3a2",
+      "id": "cisa_kev:b2dc1622c0852714",
       "source": "cisa_kev",
       "type": "security",
-      "title": "CVE-2026-145717: F5 BIG-IP APM",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "title": "CVE-2026-52910: Linux Kernel",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
       "date": "2026-12-09",
-      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
       "ai_related": false,
-      "first_seen": "2026-12-09T17:50:06+00:00"
+      "first_seen": "2026-12-10T07:33:05+00:00"
     },
     {
-      "id": "cisa_kev:359c415ad453f82f",
-      "source": "cisa_kev",
-      "type": "security",
-      "title": "CVE-2026-144435: F5 AI Guardrails and Red Team",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "id": "arxiv:a0aa01239f699664",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Authorizing Agent Tool Calls on Clean Model State",
+      "url": "http://arxiv.org/abs/2612.15274v1",
       "date": "2026-12-09",
-      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
-      "ai_related": true,
-      "first_seen": "2026-12-09T17:50:06+00:00"
+      "summary": "Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user's authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses built into agent frameworks add the framework to the trusted computing base, and their rules force a hard choice. They block valid calls after the first untrusted read, ask the user about every call, or let a model judge each call over text the attacker controls. We observe that a tool call can be authorized on the model state from before the session read any untrusted data. Untrusted data may shape when the agent acts and what it writes, while the targets of a call, such as an ",
+      "first_seen": "2026-12-10T07:33:05+00:00"
     },
     {
-      "id": "cisa_kev:165b6d24f0b73e86",
-      "source": "cisa_kev",
-      "type": "security",
-      "title": "CVE-2026-131530: Cisco Secure Email Gateway",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "id": "arxiv:38470d14ff2fdcbd",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+      "url": "http://arxiv.org/abs/2612.15167v1",
       "date": "2026-12-09",
-      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
-      "ai_related": false,
-      "first_seen": "2026-12-09T17:50:06+00:00"
+      "summary": "Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that process protected health information (PHI), ingest attacker-influenced content, and apply role- and context-dependent access policies. These systems are exposed to attacks through retrieval, identity ambiguity, workflow misuse, authorization bypass, indirect prompt injection, and multi-turn elicitation. Increasingly adaptive attackers target specific deployments and evolve based on the systems responses. Our position is that static benchmarks are necessary but structurally insufficient evidence of security posture for PHI-handl",
+      "first_seen": "2026-12-10T07:33:05+00:00"
     },
     {
-      "id": "arxiv:bf1b7b45f572406c",
+      "id": "arxiv:99b73548cf7e9440",
       "source": "arxiv",
       "type": "research",
-      "title": "Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable",
-      "url": "http://arxiv.org/abs/2612.13280v1",
-      "date": "2026-12-08",
-      "summary": "US states publish early learning standards for preschool children largely as PDFs, each formatted differently, so they are unavailable as structured data. We describe a deployed LLM pipeline that converts these documents into one schema. The hardest part is the hierarchy: a standard only makes sense under its domain, strand, and sub-strand, and the clues to that structure (label words, code formats, number of levels) vary by state. One inexpensive model call infers each document's depth map (its nesting levels and how each looks on the page), then every element is classified by its position in that map, without state-specific code. On annotated excerpts from six states, recall is 1.000 at every level in the recorded run (at least 0.978 in repeats), and an audit of 297 detections finds one ",
-      "first_seen": "2026-12-09T17:50:06+00:00"
+      "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
+      "url": "http://arxiv.org/abs/2612.14954v1",
+      "date": "2026-12-09",
+      "summary": "Recent work shows that training data can affect the behavior of a large language model (LLM) beyond their explicit content. We study whether seemingly unrelated in-context examples from general-purpose data can similarly steer an LLM toward a target behavioral trait. To test this, we build contexts by greedily adding request-response examples that shift model activations along a trait's persona vector, accounting for interactions with those already chosen. Across four models and four traits (hallucination, evil, sycophancy, and humor), these contexts, typically 5-10 examples each, induce strong behavioral shifts. Our contexts outperform random, semantic-retrieval, and per-example scoring baselines in 15 of 16 settings, exceeding the strongest baseline by 25.5 points on average (0-100). Yet",
+      "first_seen": "2026-12-10T07:33:05+00:00"
     },
     {
-      "id": "arxiv:2fc6615b73bcd4ea",
+      "id": "arxiv:519f4ec062cb3b37",
       "source": "arxiv",
       "type": "research",
-      "title": "Agentic Parsing: Reading CSV Files the Way Humans Do",
-      "url": "http://arxiv.org/abs/2612.13274v1",
-      "date": "2026-12-08",
-      "summary": "CSV parsing typically works as follows: infer a dialect, identify a header, and decode records. However, real-world CSV files routinely violate the structural assumptions underlying this abstraction. Metadata blocks, hierarchical headers, schema drift, footnotes, and combinations of these errors break the CSV structure and lead to semantically incorrect tables. We therefore re-envision CSV parsing as a semantic reconstruction task: recovering the relational table implied by the evidence contained within a file. To this end, we introduce CSVStorm, a benchmark comprising 68 CSV files with realistic errors and one unpolluted control file. Unlike existing benchmarks that emphasize parser survival or partial cell overlap, CSVStorm measures exact, whole-table reconstruction against human-verifie",
-      "first_seen": "2026-12-09T17:50:06+00:00"
+      "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+      "url": "http://arxiv.org/abs/2612.14537v1",
+      "date": "2026-12-09",
+      "summary": "As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused. We benchmark citation-grounded claim verification with two settings: standard retrieval-augmented generation (RAG) and an agentic RAG variant with iterative tool-based retrieval. Across three datasets (FEVER, MMLongBench, and the scientific Error Detection dataset) and four LLMs, performance drops substantially with task complexity. Agentic retrieval is not universally better than standard RAG: with Gemma-4 31B the former is consistently better, but with Qwen3.6-35B-A3B and GPT-OSS 120B it is only better on the two more complex dat",
+      "first_seen": "2026-12-10T07:33:05+00:00"
     },
     {
-      "id": "arxiv:fc921cdad7c1c3e8",
+      "id": "arxiv:a1db484e1a4743b4",
       "source": "arxiv",
       "type": "research",
-      "title": "Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats",
-      "url": "http://arxiv.org/abs/2612.13226v1",
-      "date": "2026-12-08",
-      "summary": "Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable text concealed from human reviewers, Unicode and encoding evasions, multilingual adversarial content, or sensitive personal data. We present SECURERESUME, a finalized multi-layer architecture that places container validation, hidden-content analysis, normalized prompt-injection screening, language-aware controls, personally identifiable information (PII) redaction, and post-extraction guardrails around the generative model. The system",
-      "first_seen": "2026-12-09T17:50:06+00:00"
+      "title": "Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control",
+      "url": "http://arxiv.org/abs/2612.14289v1",
+      "date": "2026-12-09",
+      "summary": "Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action human approval: the same structural conditions that insider threat research identifies as preconditions for insider risk. We introduce the Multi-Agent Socio-Technical Insider Threat Model (MA-STITM), which maps the five CERT insider threat categories to agentic equivalents, adds a sixth agent-specific category (the Cascading Amplifier), and proposes six agentic overlay controls for NIST SP 800-53 Rev. 5. We evaluate the framework in Chimera, a five-agent, nine-tool simulation environment built on Gemini 3 Flash, through seven controlled runs across two indirect prompt injection scenarios: confused-deputy payment fraud and ",
+      "first_seen": "2026-12-10T07:33:05+00:00"
     },
     {
-      "id": "arxiv:677ecf52b18b6cc1",
+      "id": "arxiv:fad7833170185eb6",
       "source": "arxiv",
       "type": "research",
-      "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
-      "url": "http://arxiv.org/abs/2612.13085v1",
-      "date": "2026-12-08",
-      "summary": "Large Language Models (LLMs) have advanced the capabilities of Web Agents to handle complex tasks. However, acquiring high-quality scalable trajectory data remains a critical bottleneck for training these agents in dynamic web environments. Conventional human annotation is resource-intensive and inconsistent, while existing synthetic approaches suffer from task hallucination and noisy, stuck trajectories. To address these challenges, we propose WebLinker, a framework mirroring the human cognitive process of Discovery, Trial-and-Error, and Mastery. Specifically, (1) we first construct a skeletal State-Transition Graph by exploring the website to discover its main structure. (2) An experience-augmented loop is then employed to densify the graph through iterative trial-and-error. (3) To maste",
-      "first_seen": "2026-12-09T17:50:06+00:00"
+      "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+      "url": "http://arxiv.org/abs/2612.14246v1",
+      "date": "2026-12-09",
+      "summary": "Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically target graph knowledge or reasoning. By formalizing GraphRAG retrieval as query-to-graph mapping, graph propagation, and graph-to-text projection, we identify a structural prompt-delivery vulnerability: the graph object that earns retrieval relevance need not be the text exposed to the large language model (LLM). The vulnerability allows query-aligned entries extracted from a routing block to gain graph access and propagate relevance, while projection returns their shared prompt-bearing document to the answer generator. To exploit this vulnerability, we desi",
+      "first_seen": "2026-12-10T07:33:05+00:00"
     },
     {
-      "id": "arxiv:2e9b2f52e5e61b68",
+      "id": "arxiv:18fd660d017541c6",
       "source": "arxiv",
       "type": "research",
-      "title": "Explainable Hallucination Detection for Critical Token Identification Based on Log-probs",
-      "url": "http://arxiv.org/abs/2612.12952v1",
+      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "url": "http://arxiv.org/abs/2612.14080v1",
       "date": "2026-12-08",
-      "summary": "Hallucination scores for Large Language Model (LLM) outputs indicate whether a response is likely hallucinated, but do not explain why, i.e., a scalar score provides no insight into which tokens in the response drove that judgement. Prior work for hallucination detection used generation-time log-probabilities and evaluated feature importance only in aggregate, across an entire dataset. In our work, we show that hallucination assessment for an individual LLM response can be explained at the level of its own tokens, and the critical tokens that have primarily contributed to the hallucination decision can be identified. We identify such tokens by training a recurrent network to predict hallucination using generation-time log-probability features, and then we apply SHAP and LIME to the trained",
-      "first_seen": "2026-12-09T17:50:06+00:00"
-    },
-    {
-      "id": "arxiv:43abe4b4aff7eb73",
-      "source": "arxiv",
-      "type": "research",
-      "title": "A Rank-Level Attribution Analysis for Log-Prob-Based Hallucination Detection",
-      "url": "http://arxiv.org/abs/2612.12950v1",
-      "date": "2026-12-08",
-      "summary": "Many log-probability hallucination detectors take the top-k token log-probabilities as input, but which of these values they rely on is unknown. We study a recurrent detector whose input encodes the top-20 distribution twice: as log-probabilities and as differences between consecutive ranks. Across five seeds and six hallucination types, gradient-based attribution favours the differences, whereas test-time permutation favours the log-probabilities below rank 1. Because the two encodings are redundant, gradient-based rankings reflect local sensitivity rather than which inputs the detector needs. The top-1/top-2 margin, a common confidence measure, receives little weight under every measure.",
-      "first_seen": "2026-12-09T17:50:06+00:00"
+      "summary": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. The same model scores each move under every objective the declaration allows and, by inverse planning, under candidate alternatives; their likelihood ratio accumulates in an anytime-valid e-process, so the false-alarm probability is bounded over the whole session by Ville's inequality. Undeclared pr",
+      "first_seen": "2026-12-10T07:33:05+00:00"
     }
   ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 13,
-    "store": 377
+    "new": 9,
+    "store": 386
   }
 }

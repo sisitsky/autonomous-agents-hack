@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-10T07:33:05+00:00",
+  "run_at": "2026-12-11T01:27:01+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.3
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -43,14 +43,14 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
       "category": "security",
       "status": "ok",
-      "fetched": 48,
-      "new": 2,
+      "fetched": 46,
+      "new": 4,
       "seconds": 0.2
     },
     "github_advisories": {
@@ -59,7 +59,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 1.0
+      "seconds": 0.9
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -74,16 +74,16 @@
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 7,
-      "seconds": 0.6
+      "new": 0,
+      "seconds": 1.1
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
       "category": "disclosure",
       "status": "ok",
-      "fetched": 6,
-      "new": 0,
-      "seconds": 0.5
+      "fetched": 7,
+      "new": 2,
+      "seconds": 0.4
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -96,102 +96,74 @@
   },
   "new_items": [
     {
-      "id": "cisa_kev:2f67c1da66feaebf",
+      "id": "cisa_kev:e1b6f218dd6e6ce6",
       "source": "cisa_kev",
       "type": "security",
-      "title": "CVE-2026-23871: Meta Platforms WhatsApp",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-      "date": "2026-12-09",
-      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "title": "CVE-2026-136858: JetBrains TeamCity",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+      "date": "2026-12-10",
+      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
       "ai_related": false,
-      "first_seen": "2026-12-10T07:33:05+00:00"
+      "first_seen": "2026-12-11T01:27:01+00:00"
     },
     {
-      "id": "cisa_kev:b2dc1622c0852714",
+      "id": "cisa_kev:d5de63842c35897c",
       "source": "cisa_kev",
       "type": "security",
-      "title": "CVE-2026-52910: Linux Kernel",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-      "date": "2026-12-09",
-      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "date": "2026-12-10",
+      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
       "ai_related": false,
-      "first_seen": "2026-12-10T07:33:05+00:00"
+      "first_seen": "2026-12-11T01:27:01+00:00"
     },
     {
-      "id": "arxiv:a0aa01239f699664",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Authorizing Agent Tool Calls on Clean Model State",
-      "url": "http://arxiv.org/abs/2612.15274v1",
-      "date": "2026-12-09",
-      "summary": "Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user's authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses built into agent frameworks add the framework to the trusted computing base, and their rules force a hard choice. They block valid calls after the first untrusted read, ask the user about every call, or let a model judge each call over text the attacker controls. We observe that a tool call can be authorized on the model state from before the session read any untrusted data. Untrusted data may shape when the agent acts and what it writes, while the targets of a call, such as an ",
-      "first_seen": "2026-12-10T07:33:05+00:00"
+      "id": "cisa_kev:e96b9e19ae138486",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-0342: Palo Alto Networks PAN-OS",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "date": "2026-12-10",
+      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "ai_related": false,
+      "first_seen": "2026-12-11T01:27:01+00:00"
     },
     {
-      "id": "arxiv:38470d14ff2fdcbd",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
-      "url": "http://arxiv.org/abs/2612.15167v1",
-      "date": "2026-12-09",
-      "summary": "Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that process protected health information (PHI), ingest attacker-influenced content, and apply role- and context-dependent access policies. These systems are exposed to attacks through retrieval, identity ambiguity, workflow misuse, authorization bypass, indirect prompt injection, and multi-turn elicitation. Increasingly adaptive attackers target specific deployments and evolve based on the systems responses. Our position is that static benchmarks are necessary but structurally insufficient evidence of security posture for PHI-handl",
-      "first_seen": "2026-12-10T07:33:05+00:00"
+      "id": "cisa_kev:ce6ef9d4e1f47d3a",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-105519: Microsoft Windows",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "date": "2026-12-10",
+      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "ai_related": false,
+      "first_seen": "2026-12-11T01:27:01+00:00"
     },
     {
-      "id": "arxiv:99b73548cf7e9440",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
-      "url": "http://arxiv.org/abs/2612.14954v1",
-      "date": "2026-12-09",
-      "summary": "Recent work shows that training data can affect the behavior of a large language model (LLM) beyond their explicit content. We study whether seemingly unrelated in-context examples from general-purpose data can similarly steer an LLM toward a target behavioral trait. To test this, we build contexts by greedily adding request-response examples that shift model activations along a trait's persona vector, accounting for interactions with those already chosen. Across four models and four traits (hallucination, evil, sycophancy, and humor), these contexts, typically 5-10 examples each, induce strong behavioral shifts. Our contexts outperform random, semantic-retrieval, and per-example scoring baselines in 15 of 16 settings, exceeding the strongest baseline by 25.5 points on average (0-100). Yet",
-      "first_seen": "2026-12-10T07:33:05+00:00"
+      "id": "edgar:76857167f112c3ad",
+      "source": "edgar",
+      "type": "disclosure",
+      "title": "10-Q Navan, Inc.  (NAVN)  (CIK 0001639723): AI hallucination risk disclosure",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001639723/000162828026078437",
+      "date": "2026-12-10",
+      "summary": "10-Q filed 2026-12-10 by Navan, Inc. (NAVN) (CIK 0001639723)",
+      "first_seen": "2026-12-11T01:27:01+00:00"
     },
     {
-      "id": "arxiv:519f4ec062cb3b37",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
-      "url": "http://arxiv.org/abs/2612.14537v1",
-      "date": "2026-12-09",
-      "summary": "As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused. We benchmark citation-grounded claim verification with two settings: standard retrieval-augmented generation (RAG) and an agentic RAG variant with iterative tool-based retrieval. Across three datasets (FEVER, MMLongBench, and the scientific Error Detection dataset) and four LLMs, performance drops substantially with task complexity. Agentic retrieval is not universally better than standard RAG: with Gemma-4 31B the former is consistently better, but with Qwen3.6-35B-A3B and GPT-OSS 120B it is only better on the two more complex dat",
-      "first_seen": "2026-12-10T07:33:05+00:00"
-    },
-    {
-      "id": "arxiv:a1db484e1a4743b4",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control",
-      "url": "http://arxiv.org/abs/2612.14289v1",
-      "date": "2026-12-09",
-      "summary": "Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action human approval: the same structural conditions that insider threat research identifies as preconditions for insider risk. We introduce the Multi-Agent Socio-Technical Insider Threat Model (MA-STITM), which maps the five CERT insider threat categories to agentic equivalents, adds a sixth agent-specific category (the Cascading Amplifier), and proposes six agentic overlay controls for NIST SP 800-53 Rev. 5. We evaluate the framework in Chimera, a five-agent, nine-tool simulation environment built on Gemini 3 Flash, through seven controlled runs across two indirect prompt injection scenarios: confused-deputy payment fraud and ",
-      "first_seen": "2026-12-10T07:33:05+00:00"
-    },
-    {
-      "id": "arxiv:fad7833170185eb6",
-      "source": "arxiv",
-      "type": "research",
-      "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
-      "url": "http://arxiv.org/abs/2612.14246v1",
-      "date": "2026-12-09",
-      "summary": "Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically target graph knowledge or reasoning. By formalizing GraphRAG retrieval as query-to-graph mapping, graph propagation, and graph-to-text projection, we identify a structural prompt-delivery vulnerability: the graph object that earns retrieval relevance need not be the text exposed to the large language model (LLM). The vulnerability allows query-aligned entries extracted from a routing block to gain graph access and propagate relevance, while projection returns their shared prompt-bearing document to the answer generator. To exploit this vulnerability, we desi",
-      "first_seen": "2026-12-10T07:33:05+00:00"
-    },
-    {
-      "id": "arxiv:18fd660d017541c6",
-      "source": "arxiv",
-      "type": "research",
-      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
-      "url": "http://arxiv.org/abs/2612.14080v1",
-      "date": "2026-12-08",
-      "summary": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. The same model scores each move under every objective the declaration allows and, by inverse planning, under candidate alternatives; their likelihood ratio accumulates in an anytime-valid e-process, so the false-alarm probability is bounded over the whole session by Ville's inequality. Undeclared pr",
-      "first_seen": "2026-12-10T07:33:05+00:00"
+      "id": "edgar:9e4866084374585e",
+      "source": "edgar",
+      "type": "disclosure",
+      "title": "10-Q C3.ai, Inc.  (AI)  (CIK 0001577526): AI hallucination risk disclosure",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001577526/000157752626000200",
+      "date": "2026-12-10",
+      "summary": "10-Q filed 2026-12-10 by C3.ai, Inc. (AI) (CIK 0001577526)",
+      "first_seen": "2026-12-11T01:27:01+00:00"
     }
   ],
   "totals": {
     "sources_ok": 8,
     "sources": 11,
-    "new": 9,
-    "store": 386
+    "new": 6,
+    "store": 392
   }
 }

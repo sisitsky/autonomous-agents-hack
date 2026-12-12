@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T18:00:19+00:00",
+  "run_at": "2026-12-12T09:26:15+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -7,8 +7,8 @@
       "category": "regulation",
       "status": "ok",
       "fetched": 20,
-      "new": 2,
-      "seconds": 0.1
+      "new": 0,
+      "seconds": 0.3
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -48,8 +48,8 @@
       "name": "CISA Known Exploited Vulnerabilities",
       "category": "security",
       "status": "ok",
-      "fetched": 46,
-      "new": 0,
+      "fetched": 47,
+      "new": 1,
       "seconds": 0.3
     },
     "github_advisories": {
@@ -58,7 +58,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.9
+      "seconds": 1.4
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -66,15 +66,15 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 0.5
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 4,
-      "seconds": 1.7
+      "new": 0,
+      "seconds": 0.4
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -82,7 +82,7 @@
       "status": "ok",
       "fetched": 7,
       "new": 0,
-      "seconds": 0.9
+      "seconds": 0.5
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -95,72 +95,21 @@
   },
   "new_items": [
     {
-      "id": "federal_register:f51f6deb826575ef",
-      "source": "federal_register",
-      "type": "regulation",
-      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "id": "cisa_kev:7a1c73e9bb1d16de",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-140097: Vite Vite",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
       "date": "2026-12-11",
-      "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PERM program and Labor Condition Applications (LCAs) to incorporate changes to the computation of wage levels under the Department's four-tier prevailing wage structure based on the Occupational Employm",
-      "agency": "Labor Department, Employment and Training Administration",
-      "first_seen": "2026-12-11T18:00:19+00:00"
-    },
-    {
-      "id": "federal_register:3ed85806f827000a",
-      "source": "federal_register",
-      "type": "regulation",
-      "title": "Reducing Federal Burden for Head Start Programs",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
-      "date": "2026-12-11",
-      "summary": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; returns substantial local control to Head Start agencies; recognizes parents as the primary caregivers and decision-makers for their children; emphasizes the critical role of health, nutrition, and physical exercise for young children; and maintains the quality and scope of services required under the Act while creating conditions that may further enhance both.",
-      "agency": "Health and Human Services Department, Children and Families Administration",
-      "first_seen": "2026-12-11T18:00:19+00:00"
-    },
-    {
-      "id": "arxiv:11e0fd2ae75e96d3",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
-      "url": "http://arxiv.org/abs/2612.17231v1",
-      "date": "2026-12-10",
-      "summary": "Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods. These approaches have two problems. They are costly, because they run a heavy model on every call, even for simple tasks that a small model could handle. They are also not deterministic: an LLM reviewer can hallucinate, so it may approve a wrong plan or break a correct one, and the outcome cannot be predicted in advance. We propose a JEV-based architecture that adds certainty to planning at lower cost. A Qwen3-4B[17] planner writes a typed intermediate representation (IR) with explicit data re",
-      "first_seen": "2026-12-11T18:00:19+00:00"
-    },
-    {
-      "id": "arxiv:30d1cd4fd3a66028",
-      "source": "arxiv",
-      "type": "research",
-      "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
-      "url": "http://arxiv.org/abs/2612.16149v1",
-      "date": "2026-12-10",
-      "summary": "Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search returns passages, not arguments, and a general-purpose language model asked the same question answers fluently while silently inventing or misattributing the underlying evidence, a failure mode familiar from hallucination studies (Ji et al., 2023). We build, from 47 sedimentology and stratigraphy documents, a knowledge base that stores both entity-level knowledge (15,961 entities, 24,765 relations) and an argument layer of 1,470 Toulmin-style claims with 2,144 evidence spans, of which 97.5% are matched verbatim to the source text, plus 1,805 cross",
-      "first_seen": "2026-12-11T18:00:19+00:00"
-    },
-    {
-      "id": "arxiv:46485375db0a5aa0",
-      "source": "arxiv",
-      "type": "research",
-      "title": "SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents",
-      "url": "http://arxiv.org/abs/2612.16134v1",
-      "date": "2026-12-10",
-      "summary": "Tool-using large language model (LLM) agents can manipulate local files, system processes, and external web services to automate complex real-world workflows. However, existing agent platforms adopt persistent full-task permission models. Such overbroad, long-lived privileges substantially expand the attack surface, enabling indirect prompt injection adversaries to chain cross-step privileges and cause sensitive data leakage or unauthorized system manipulation. To mitigate this critical security vulnerability, we present SnapClaw, a security framework that enforces stepwise least privilege via a novel permission-flow control paradigm. SnapClaw decouples untrusted agent reasoning from privilege governance through sandbox isolation and an external trusted controller. It transforms agent-gene",
-      "first_seen": "2026-12-11T18:00:19+00:00"
-    },
-    {
-      "id": "arxiv:de4c500e51bfc813",
-      "source": "arxiv",
-      "type": "research",
-      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
-      "url": "http://arxiv.org/abs/2612.14080v2",
-      "date": "2026-12-08",
-      "summary": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. The same model scores each move under every objective the declaration allows and, by inverse planning, under candidate alternatives; their likelihood ratio accumulates in an anytime-valid e-process, so the false-alarm probability is bounded over the whole session by Ville's inequality. Undeclared pr",
-      "first_seen": "2026-12-11T18:00:19+00:00"
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "ai_related": false,
+      "first_seen": "2026-12-12T09:26:15+00:00"
     }
   ],
   "totals": {
     "sources_ok": 9,
     "sources": 11,
-    "new": 6,
-    "store": 398
+    "new": 1,
+    "store": 399
   }
 }

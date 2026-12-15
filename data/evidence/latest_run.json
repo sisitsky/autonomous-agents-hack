@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-14T06:21:44+00:00",
+  "run_at": "2026-12-15T03:30:03+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.2
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -42,7 +42,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -50,15 +50,16 @@
       "status": "ok",
       "fetched": 45,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.2
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
       "category": "security",
-      "status": "ok",
+      "status": "error",
+      "error": "HTTP Error 403: rate limit exceeded",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.9
+      "seconds": 0.2
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -66,24 +67,24 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 1.1
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
-      "status": "error",
-      "error": "The read operation timed out",
-      "fetched": 0,
-      "new": 0,
-      "seconds": 25.2
+      "status": "ok",
+      "fetched": 15,
+      "new": 15,
+      "seconds": 1.1
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
       "category": "disclosure",
-      "status": "ok",
-      "fetched": 4,
+      "status": "error",
+      "error": "HTTP Error 500: Internal Server Error",
+      "fetched": 0,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.1
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -94,11 +95,162 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "arxiv:9c54d0fa161ca605",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Probe-Guided Reinforcement Learning for Vision-Language Models",
+      "url": "http://arxiv.org/abs/2612.20130v1",
+      "date": "2026-12-12",
+      "summary": "Vision-language models (VLMs) frequently hallucinate, generating objects, attributes, and relations that are not grounded in the input image. Although reinforcement learning (RL) has emerged as a promising mitigation strategy, existing methods rely on costly external reward signals, such as LLM judges, object detectors, or human annotations, that typically only score responses globally. In this work, we introduce SPIRO (Self-Probe Internal Reward Optimisation), a novel framework that trains lightweight probes on a frozen model's activations and uses them as token-span rewards for RL fine-tuning via Group Relative Policy Optimization (GRPO). On average across five VLMs from three model families, we show that SPIRO is highly effective and generalizable, where it reduces hallucinations by 37.",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:321adee014a4e2a3",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation",
+      "url": "http://arxiv.org/abs/2612.20129v1",
+      "date": "2026-12-12",
+      "summary": "Multilingual neural machine translation models such as NLLB-200 support Sindhi, but their training data are dominated by formal and web-crawled text, limiting their ability to translate conversational and dialogue-oriented Sindhi. To the best of our knowledge, no publicly available conversational Sindhi-English parallel corpus has been developed specifically for this setting. We address this gap by constructing a conversational Sindhi-English parallel corpus from 142 printed Sindhi books, comprising novels and short stories. The corpus construction pipeline combines image preprocessing, Tesseract-based OCR, rule-based dialogue filtering, and large language model (LLM)-assisted correction, translation, and contextual labelling. The resulting corpus contains 35{,}411 sentence pairs distribut",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:e0a8053212b4fc4a",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet",
+      "url": "http://arxiv.org/abs/2612.19986v1",
+      "date": "2026-12-12",
+      "summary": "Agent-native filesystem recovery is important for long-running tasks that need to undo unexpected file and directory modifications, such as those caused by LLM hallucinations. Existing approaches roll back all effects after a checkpoint, including changes to unrelated files and directories. This wastes 54.02% to 56.98% of task progress and increases recovery time and token costs. We propose Lancet, an agent-native filesystem recovery framework for fast rollback. Its key idea is dependency-guided rollback: undo effects related to user-specified files or directories while preserving unrelated effects. This approach must identify related effects and keep filesystem state consistent with agent context. Lancet addresses these challenges with a state tracer and a state synchronizer. We implement",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:674ae767389a8d1c",
+      "source": "arxiv",
+      "type": "research",
+      "title": "AI Agent Governance with Formal Verification",
+      "url": "http://arxiv.org/abs/2612.19882v1",
+      "date": "2026-12-12",
+      "summary": "Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue that formal verification can serve as the foundation of agent governance. The model's behavior cannot be proved, but the agent harness around it is deterministic software whose decisions can be verified for every possible input; with the rules enforced there, compliance can be proved rather than merely measured. We instantiate this view with TAP (Trustworthy Agentic Plugin), a runtime enforcement framework that holds enterprise agents to their institution's Standard Operating P",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:412b71240650559c",
+      "source": "arxiv",
+      "type": "research",
+      "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+      "url": "http://arxiv.org/abs/2612.19555v1",
+      "date": "2026-12-12",
+      "summary": "Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass Large Language Models (LLMs) can reason over such data, but they are prone to logical hallucinations during multi-step reasoning, degrade when long telemetry fills their context, and cannot verify their own conclusions. This paper introduces a Multi-Agent Prover-Verifier Framework for automated RCA, inspired by interactive proof systems and built with the Google Agent Development Kit (ADK). A Prover agent formulates a root-cause hypothesis from equipment telemetry and checks it with code it generates and executes.",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:d16a05e8833e20b6",
+      "source": "arxiv",
+      "type": "research",
+      "title": "ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis",
+      "url": "http://arxiv.org/abs/2612.19520v1",
+      "date": "2026-12-12",
+      "summary": "Autonomous driving (AD) stacks and over-actuated intelligent chassis systems remain structurally decoupled: upstream planners typically generate kinematic paths under nominal road-adhesion assumptions, whereas downstream chassis actuators (active front steering (AFS), direct yaw-moment control (DYC), anti-lock braking systems (ABS), and active suspension) must jointly contend for a coupled tire friction circle. Although foundation-model driving agents promise predictive semantic reasoning, generic software harnesses based on schema checks and fixed timeouts cannot bound nonlinear tire dynamics under visual hallucinations or heavy-tailed inference delays. To bridge this gap, this paper proposes ChassisHarness, a physics-aware control-theoretic harness framework instantiating Agent = Model +",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:fe2cdbc078591119",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems",
+      "url": "http://arxiv.org/abs/2612.19492v1",
+      "date": "2026-12-11",
+      "summary": "Retrieval-Augmented Generation (RAG) is increasingly embedded in software engineering (SE) tools, yet the evaluators used to assess these systems are rarely validated themselves and seldom provide actionable guidance for developers. We present RAGLynx, a quality-assurance framework combining scenario-driven benchmarking, a calibrated semantic evaluator, a semantic-lexical diagnostic layer, and an intervention recommender. In a controlled meta-evaluation on 300 QA pairs adjudicated by a human-calibrated LLM judge (kappa = 0.88), the RAGLynx evaluator achieves 90.7% correctness compared to 66.3% for RAGChecker and 46.0% for RAGAS, with the largest gains on multiple-choice and unanswerable queries. Blind validation indicates that semantic-lexical divergence primarily reflects response-format ",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:5964038abfbf3969",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "url": "http://arxiv.org/abs/2612.19294v1",
+      "date": "2026-12-11",
+      "summary": "Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%) fail a deeper check, and 32 produce wrong results when run; a factorial function, for example, returns 2 instead of 6. Regenerating the rewrites reproduces this failure. In practice, the flaw is invisible: under Alive2's default loop bound, which ",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:5028f8e8da26a520",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
+      "url": "http://arxiv.org/abs/2612.18849v1",
+      "date": "2026-12-11",
+      "summary": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mainly rely on training-time techniques such as differential privacy, data filtering, or unlearning, which are often infeasible for proprietary or already deployed systems. This leaves a critical gap in real-world protection, as no unified inference-time framework currently detects privacy leakage by jointly monitoring multiple signals during generation. This paper presents Argox, an opensource framework for real-time protection of LLMs through ",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:9a26e5b1de29cb0f",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification",
+      "url": "http://arxiv.org/abs/2612.18826v1",
+      "date": "2026-12-11",
+      "summary": "Phishing sites that impersonate a brand are often overlooked by traditional phishing detection. We present a pipeline that protects a single brand, from domain discovery to analyst review. A CatBoost classifier screens the domains of newly issued certificates in Certificate Transparency logs. Suspicious domains enter a watchlist that is re-crawled on a falloff schedule, so a domain parked behind harmless content is checked again when it changes. Each new version of a page is classified by a local logo detector and two multimodal LLMs that read both the screenshot and the HTML source. We evaluate the classifier on 3{,}324 pages, including 557 LLM-generated clones of the brand's homepage, 900 clones that an attacker modified with prompt injection to evade detection, and real pages labelled b",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:5592695615e50b7f",
+      "source": "arxiv",
+      "type": "research",
+      "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+      "url": "http://arxiv.org/abs/2612.18611v1",
+      "date": "2026-12-11",
+      "summary": "Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it. We study what happens when the intent is depicted instead. Semantic Prompt Injection (SPI), an automated black-box attack, draws a malicious coding objective as a text-free procedural diagram of icons and arrows and sends it with an empty text prompt. Unguarded, SPI is weak. On 24 HarmBench cyber-intrusion behaviors and six commercial MLLMs, it succeeds on 11.1% of behavior--victim pairs in our archived run, and all 16 of these successes pass execution tests. Over three replications at a 30-query budget, it reaches 10.6%, several times below text jailbreaks, mostly because the victims misread the diagra",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:09605c2e447373a3",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements",
+      "url": "http://arxiv.org/abs/2612.18116v1",
+      "date": "2026-12-11",
+      "summary": "When a language model answers a question from official statistics, a wrong figure in the answer can mislead its reader. Proof-Carrying Numbers (PCN) addresses this by verifying each number shown against an authoritative record. However, a sentence can still give the wrong country or the wrong direction while every number in it is verified. In this paper, we propose Proof-Carrying Claims (PCC), which extends the guarantee from the number to the whole claim. In PCC, the model writes a claim frame, i.e., the shape of a sentence whose fact-bearing words are references to records or to declared relations over them, and a deterministic renderer writes those words. A frame is accepted when five mechanical checks pass, and a connector such as \"but\" is accepted only when the condition it asserts ho",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:a29a299b68b4bafa",
+      "source": "arxiv",
+      "type": "research",
+      "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
+      "url": "http://arxiv.org/abs/2612.18054v1",
+      "date": "2026-12-11",
+      "summary": "Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports. However, achieving faithful data-bound artifact synthesis remains difficult because existing pipelines either copy raw tables through the token stream or execute unconstrained code in privileged containers. We propose RefCompiler, a reference-mediated compilation framework that enables exact, sandbox-free artifact synthesis over opaque data handles at constant prompt complexity in row count. Specifically, tool outputs remain in a session-scoped store behind unguessable handles exposing only compact column-schema digests, while the model authors declarative specifications and derivations in a total columnar language. An in-process co",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:478dbf575b917e27",
+      "source": "arxiv",
+      "type": "research",
+      "title": "AttnShield: Detecting Prompt-Injection Attacks on Private LLM Inference",
+      "url": "http://arxiv.org/abs/2612.19208v1",
+      "date": "2026-12-11",
+      "summary": "Private LLM inference effectively protects both user inputs and model parameters from exposure. However, this setting inadvertently facilitates a potential malicious adversary. For instance, while prompt injection attacks are detected in plaintext by analyzing user inputs, such detection mechanisms fail in the context of private inference because the user's input remains encrypted and inaccessible for inspection. To address this, we present AttnShield, a prompt-injection detection framework for private LLM inference. Instead of inspecting the prompt, it performs attention-based prompt-injection detection directly over secret-shared attention features, and releases only a Boolean value indicating whether such an attack has occurred. This method can integrate with any private LLM inference s",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    },
+    {
+      "id": "arxiv:87620b950e9964a2",
+      "source": "arxiv",
+      "type": "research",
+      "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+      "url": "http://arxiv.org/abs/2612.17952v1",
+      "date": "2026-12-11",
+      "summary": "Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-dependent tasks need. Alignment-based defenses let the run change, but rely on a model that reads the attacker's text to decide whether each call fits the task. We propose TOAST, which reformulates IPI defense as online trust inference over a compiled security requirement. It builds on two insights. Trust follows who can write the data rather than what it says, and the user request fixes the preconditions of its actions ",
+      "first_seen": "2026-12-15T03:30:03+00:00"
+    }
+  ],
   "totals": {
-    "sources_ok": 8,
+    "sources_ok": 7,
     "sources": 11,
-    "new": 0,
-    "store": 401
+    "new": 15,
+    "store": 416
   }
 }

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T12:17:14+00:00",
+  "run_at": "2026-12-16T21:39:58+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -7,8 +7,8 @@
       "category": "regulation",
       "status": "ok",
       "fetched": 20,
-      "new": 1,
-      "seconds": 0.1
+      "new": 0,
+      "seconds": 0.4
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.2
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -42,23 +42,23 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.0
+      "seconds": 0.2
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
       "category": "security",
       "status": "ok",
-      "fetched": 47,
-      "new": 0,
-      "seconds": 1.4
+      "fetched": 69,
+      "new": 22,
+      "seconds": 0.2
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
       "category": "security",
       "status": "ok",
-      "fetched": 0,
-      "new": 0,
-      "seconds": 1.3
+      "fetched": 2,
+      "new": 2,
+      "seconds": 1.5
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -66,23 +66,24 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.7
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 7,
-      "seconds": 0.4
+      "new": 0,
+      "seconds": 0.6
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
       "category": "disclosure",
-      "status": "ok",
-      "fetched": 4,
+      "status": "error",
+      "error": "HTTP Error 500: Internal Server Error",
+      "fetched": 0,
       "new": 0,
-      "seconds": 0.7
+      "seconds": 0.3
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -95,91 +96,276 @@
   },
   "new_items": [
     {
-      "id": "federal_register:ee6bdb8917ee3e61",
-      "source": "federal_register",
-      "type": "regulation",
-      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "id": "cisa_kev:34ef1d4d4df09d10",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2022-32793: Apple Multiple Products",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
       "date": "2026-12-16",
-      "summary": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hearing expert testimony and continue briefing planning on the committee's chosen topic of artificial intelligence and its application in voting administration.",
-      "agency": "Civil Rights Commission",
-      "first_seen": "2026-12-16T12:17:14+00:00"
+      "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
     },
     {
-      "id": "arxiv:17ea237beba31e25",
-      "source": "arxiv",
-      "type": "research",
-      "title": "How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences",
-      "url": "http://arxiv.org/abs/2612.24717v1",
-      "date": "2026-12-15",
-      "summary": "If robots are to succeed in our world they must understand human implicit principles, to avoid costly errors. Even simple tasks like grocery packing require decision-making grounded in human preferences. In this paper, we evaluate the ability of Large Language Models and Vision-Language Models from three major AI providers (OpenAI GPT, Google Gemini, and Anthropic Claude) to perform human-like packing sequences in a grocery task. We benchmark these models output across three prompt modalities: (i) text-only, providing an unordered list of grocery items; (ii) image-only, providing a top-down view of the items and box; and (iii) combined image and text. We analyse which items models tend to place first and last, how closely their sequences align with human preferences, and the degree to whic",
-      "first_seen": "2026-12-16T12:17:14+00:00"
+      "id": "cisa_kev:8fb03d8fe2d42253",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2022-26771: Apple Multiple Products",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+      "date": "2026-12-16",
+      "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
     },
     {
-      "id": "arxiv:19f0e47456f4cd1c",
-      "source": "arxiv",
-      "type": "research",
-      "title": "ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure",
-      "url": "http://arxiv.org/abs/2612.24421v1",
-      "date": "2026-12-15",
-      "summary": "Foundation-model agents plan over tool catalogs far larger than their context, so a pre-planning step must decide which actions the planner may use. Today this step ranks tools by relevance, like document retrieval, and breaks two planning invariants: a plan fails when one transitive prerequisite, such as an authentication call, is left out, and destructive operators are exposed when safer ones would serve. We treat the step as action-space compilation: choosing a token-budgeted action set that is executable and least-privilege by solving a risk-aware AND-OR precondition closure problem. We prove the problem strongly NP-hard and show that greedy closure can be arbitrarily bad. ClosurePlan solves it exactly with a lazily cut mixed-integer program, or in milliseconds with LP-certified packin",
-      "first_seen": "2026-12-16T12:17:14+00:00"
+      "id": "cisa_kev:99bdde9aa9b812b9",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2024-3157: Google Chromium",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+      "date": "2026-12-16",
+      "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
     },
     {
-      "id": "arxiv:3b213cbdafc14db5",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
-      "url": "http://arxiv.org/abs/2612.23993v1",
-      "date": "2026-12-15",
-      "summary": "Large language models are used as agents that call external tools and reason over the returned content. This capability exposes them to indirect prompt injection (IPI), in which malicious instructions embedded in tool outputs can redirect an agent toward an attacker's goal. Existing IPI defenses remain vulnerable to adaptive attackers, motivating automated red teaming to strengthen them. However, naive automated red teaming can collapse to a narrow set of previously discovered tactics instead of exploring distinct attack mechanisms. Even when new mechanisms are discovered, existing IPI red teaming frameworks use them only to expose vulnerabilities rather than to construct a deployable defense. We introduce AdapTax, a training-free framework that adaptively constructs an interpretable taxon",
-      "first_seen": "2026-12-16T12:17:14+00:00"
+      "id": "cisa_kev:aa78e1c9cfe66cf4",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+      "date": "2026-12-16",
+      "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
     },
     {
-      "id": "arxiv:66ea5f5311343473",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games",
-      "url": "http://arxiv.org/abs/2612.23339v1",
-      "date": "2026-12-14",
-      "summary": "Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face state-space explosion. We propose a scalable runtime shielding framework that formulates tool-call enforcement as a two-player safety game and learns intervention strategies through self-play and policy/value-guided Monte Carlo tree search. On AgentDojo with a live open-weight LLM agent, our shield reduces in-distribution attack success from 24.2% to 0.0%, with protection comparable to a probabilistic-monitoring baseline and more stable results than model-free reinforcement learning in the tested seeds. In controlle",
-      "first_seen": "2026-12-16T12:17:14+00:00"
+      "id": "cisa_kev:1987b4ff169eaba4",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2025-29927: Vercel Next.js",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+      "date": "2026-12-16",
+      "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
     },
     {
-      "id": "arxiv:a0bfd09bcc25cca2",
-      "source": "arxiv",
-      "type": "research",
-      "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
-      "url": "http://arxiv.org/abs/2612.23265v1",
-      "date": "2026-12-14",
-      "summary": "Architectural defenses such as CaMeL, Progent, ROPE and FORGE stop prompt injection by constraining where tool-call arguments come from or which calls may run. They assume that the attacker controls the data an agent reads. We ask whether they still help when the attacker is the agent's own model, as in AI control. We port all four defenses to two ControlArena settings, have a weaker trusted model write their policies, and attack them with three untrusted models. As preventers, the defenses fail: no configuration is both useful and safe, because the model rewrites a denied call. As detectors, denials help only while the attacker writes its target literally, and only if 9% of honest runs can be audited. Once the attacker knows that a denial triggers an audit, FORGE misses 33-89% of attacks,",
-      "first_seen": "2026-12-16T12:17:14+00:00"
+      "id": "cisa_kev:6082b423836d49f2",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-86934: Claris FileMaker Server",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+      "date": "2026-12-16",
+      "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
     },
     {
-      "id": "arxiv:0949a409f46e9d8d",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
-      "url": "http://arxiv.org/abs/2612.23098v1",
-      "date": "2026-12-14",
-      "summary": "Agentic systems are reshaping human-computer interaction by allowing users to specify goals in natural language while the system plans and acts across tools, applications, and resources. As such systems gain real privileges, they correspondingly introduce real security risks. Prior work has studied threats such as prompt injection, tool misuse, and excessive agency, and has explored defenses such as access control and execution isolation. However, much of this understanding remains centered on interaction boundaries, leaving underexplored how untrusted external inputs are incorporated and become effective inside real agentic software. In this paper, we take OpenClaw as a representative agentic system and study external-input risk by tracing how externally controlled or externally influence",
-      "first_seen": "2026-12-16T12:17:14+00:00"
+      "id": "cisa_kev:43cb44934be1588c",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-58072: Veeam Service Provider Console",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+      "date": "2026-12-16",
+      "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
     },
     {
-      "id": "arxiv:d586d3e6b5ccb07b",
-      "source": "arxiv",
-      "type": "research",
-      "title": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
-      "url": "http://arxiv.org/abs/2612.21640v2",
-      "date": "2026-12-14",
-      "summary": "Large language model (LLM) agents increasingly turn natural-language requests into real-world actions, where a single hallucinated field can cause irreversible loss. We study this problem in decentralized finance (DeFi), a high-stakes domain where every transaction can be replayed deterministically. We introduce VIC-HTN (Verifiable Intent Compilation via Hierarchical Task Networks), a neuro-symbolic compiler that restricts the LLM to an untrusted parser emitting only a typed intent. A deterministic envelope then completes missing fields, plans hierarchically, and grounds execution-critical parameters from a trusted registry and pinned chain state. It checks constraints and abstains on ambiguous or infeasible requests. We also introduce RIVET, a benchmark of 4,300 episodes grounded in real,",
-      "first_seen": "2026-12-16T12:17:14+00:00"
+      "id": "cisa_kev:879709bce38b9ad2",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-58073: Veeam Service Provider Console",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+      "date": "2026-12-16",
+      "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:862b85ea99fada57",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-41225: F5 BIG-IP",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+      "date": "2026-12-16",
+      "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:0829c32e092a17db",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2025-54249: Adobe Experience Manager",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+      "date": "2026-12-16",
+      "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:83de99c1c92e6e6a",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2025-4576: Liferay Portal and DXP",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+      "date": "2026-12-16",
+      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry\u2019s cover image caption. The script could execute in a user\u2019s browser.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:ab48d542e7aa0e36",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2025-4123: Grafana Grafana",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+      "date": "2026-12-16",
+      "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user\u2019s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:08832f1d2ba29435",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2025-4388: Liferay Portal and DXP",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+      "date": "2026-12-16",
+      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user\u2019s browser.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:f675012a9e750812",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2025-46337: ADOdb ADOdb",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+      "date": "2026-12-16",
+      "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:4775cbfc9f04f9e4",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2024-38474: Apache HTTP Server",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+      "date": "2026-12-16",
+      "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server\u2019s rewrite rules and configuration.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:26845dff98a2dd97",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2024-25608: Liferay Portal and DXP",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+      "date": "2026-12-16",
+      "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:c179e8478645de53",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2024-37152: Argo Project Argo CD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+      "date": "2026-12-16",
+      "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:14b38ff435063c59",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2023-45648: Apache Tomcat",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+      "date": "2026-12-16",
+      "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:e8ca2038097d25e9",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2022-0342: Zyxel Multiple Firewalls",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+      "date": "2026-12-16",
+      "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:1b7cd43c0afcc69c",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-142383: Fortinet FortiWeb",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+      "date": "2026-12-16",
+      "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:a6b5f672304cbb6d",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "date": "2026-12-16",
+      "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "cisa_kev:b1997a35dc97ced8",
+      "source": "cisa_kev",
+      "type": "security",
+      "title": "CVE-2026-145705: Microsoft Windows",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+      "date": "2026-12-16",
+      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "ai_related": false,
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "github_advisories:c827b35590b8a2eb",
+      "source": "github_advisories",
+      "type": "security",
+      "title": "GHSA-v267-gpq6-pvhv: vllm: Oversized images can exhaust server memory and disrupt service",
+      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+      "date": "2026-12-16",
+      "summary": "## Summary The vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected. ## Details The loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing a vLLM pixel limit. Decoding can allocate substantially more memory than the encoded file occupies. ## Impact Exhausting host memory can terminate the API worker and interrupt service for other requests. ## Affected versions This affects `vllm` versions `< 0.25.0`. The first fixed release is `0.",
+      "package": "vllm",
+      "severity": "high",
+      "first_seen": "2026-12-16T21:39:58+00:00"
+    },
+    {
+      "id": "github_advisories:06ee8752059d2d98",
+      "source": "github_advisories",
+      "type": "security",
+      "title": "GHSA-984c-w4rc-mv87: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+      "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+      "date": "2026-12-16",
+      "summary": "## Summary An explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires. ## Details The frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlier text-length check, leaving the amount of tokenizer work dependent on the full prompt text. ## Impact Excessive tokenizer work can consume frontend CPU and memory and delay or interrupt other requests. ## Affected versions This affects `vllm` versions `>= 0.22.0, < 0.25.0`. The first fixed release is `0.25.0`.",
+      "package": "vllm",
+      "severity": "medium",
+      "first_seen": "2026-12-16T21:39:58+00:00"
     }
   ],
   "totals": {
-    "sources_ok": 9,
+    "sources_ok": 8,
     "sources": 11,
-    "new": 8,
-    "store": 435
+    "new": 24,
+    "store": 459
   }
 }

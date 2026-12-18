@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-18T01:25:39+00:00",
+  "run_at": "2026-12-18T08:03:26+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.5
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.2
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.2
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -50,7 +50,7 @@
       "status": "ok",
       "fetched": 71,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -66,15 +66,15 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 0.5
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 0,
-      "seconds": 0.3
+      "new": 6,
+      "seconds": 0.4
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -82,7 +82,7 @@
       "status": "ok",
       "fetched": 3,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 10.6
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -93,11 +93,72 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "arxiv:c2942c640a2ecf91",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "url": "http://arxiv.org/abs/2612.29391v1",
+      "date": "2026-12-17",
+      "summary": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, coupling a frozen LLM (Qwen2.5-Coder-7B) with 40.2M trainable parameters (6.3M Global Pair Head, 6.3M Per-Test Head, and 27.6M Cross-Attention Decoder) trained in 99.8 GPU-hours by semantic mutational l",
+      "first_seen": "2026-12-18T08:03:26+00:00"
+    },
+    {
+      "id": "arxiv:cfa92393ad6253c4",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "url": "http://arxiv.org/abs/2612.29325v1",
+      "date": "2026-12-17",
+      "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize this interaction as a mixed-motive game in which the two agents share an interest in completing the task but compete over the disclosure of contextua",
+      "first_seen": "2026-12-18T08:03:26+00:00"
+    },
+    {
+      "id": "arxiv:cf47b68cf00f7938",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection",
+      "url": "http://arxiv.org/abs/2612.29076v1",
+      "date": "2026-12-17",
+      "summary": "Large language model assistants increasingly process system instructions alongside lower-trust requests and data. When instructions conflict, wording alone is unreliable: the same request can be authorized, quoted as data, or actively redirecting the task. The final response shows which behavior won but not whether the losing instruction was discarded. A small perturbation in decoding offered a clue: the response switched from the system-specified task to a lower-priority request, exposing both as behaviorally available. We call this phenomenon Instruction Competition and use controlled competitions to rank each model's attention routes by how well they preserve behavioral shifts. Routes selected from the frozen ranking are used downstream to assess two factors: whether a candidate can act",
+      "first_seen": "2026-12-18T08:03:26+00:00"
+    },
+    {
+      "id": "arxiv:96c80d288a748268",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness",
+      "url": "http://arxiv.org/abs/2612.28946v1",
+      "date": "2026-12-17",
+      "summary": "Diffusion large language models (DLMs) have recently emerged as a promising alternative to autoregressive LLMs, yet hallucination in DLMs remains underexplored, with limited understanding of how factual errors emerge during the remasking process. Existing DLM-specific detectors exploit denoising trajectories through supervised models over selected sub-traces or structured token interactions, introducing additional training and trajectory modeling. In this work, we first identify an early factual commitment phenomenon in LLaDA, where factual responses tend to reveal answer-defining information earlier than hallucinated responses. This suggests that factuality-related evidence is concentrated in particular commitment events rather than distributed uniformly across the denoising trajectory. T",
+      "first_seen": "2026-12-18T08:03:26+00:00"
+    },
+    {
+      "id": "arxiv:752ab6fdf0829929",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
+      "url": "http://arxiv.org/abs/2612.28745v1",
+      "date": "2026-12-17",
+      "summary": "Masked diffusion language models such as LLaDA and Dream decode tokens in parallel under bidirectional attention, exposing even preference-aligned models to prefilled response anchors and masked prompt-slot attacks with 64-84% attack success rates. Existing inference-time defences either miss these attacks, degrade benign utility via prompt remasking, or monitor only final-layer states that weaken under anchor prefilling. We present a two-stage hidden-state monitor trained strictly on natural prompts without external classifiers or multi-step regeneration. Stage 1 probes initially masked positions at step 0 across three depth bands using shrinkage-LDA orthogonalized against the model's refusal subspace, blocking overt jailbreaks before denoising and routing borderline prompts to Stage 2. B",
+      "first_seen": "2026-12-18T08:03:26+00:00"
+    },
+    {
+      "id": "arxiv:95127dbb8fb8afb6",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents",
+      "url": "http://arxiv.org/abs/2612.28020v1",
+      "date": "2026-12-17",
+      "summary": "Prompt injection poses a fundamental authorization challenge for LLM agents. Attackers can induce unauthorized actions without bypassing tool permissions. They exploit the gap between an agent's capabilities and the user's task-specific intent. This gap is hard to close. User requests often leave critical parameters unspecified. Agents must obtain these values from external content, which may be attacker-controlled. We present Rebuke, a runtime monitor for task-scoped authorization. Untrusted data can supply task parameters, but should not determine what the agent is authorized to do. Rebuke captures user-stated constraints in a task-specific mission file. It enforces explicit constraints through deterministic value matching and asks users to approve unspecified values. Crucially, approval",
+      "first_seen": "2026-12-18T08:03:26+00:00"
+    }
+  ],
   "totals": {
     "sources_ok": 9,
     "sources": 11,
-    "new": 0,
-    "store": 469
+    "new": 6,
+    "store": 475
   }
 }

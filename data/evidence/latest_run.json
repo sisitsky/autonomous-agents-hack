@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-17T21:08:43+00:00",
+  "run_at": "2026-12-18T01:25:39+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.8
+      "seconds": 0.1
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -48,9 +48,9 @@
       "name": "CISA Known Exploited Vulnerabilities",
       "category": "security",
       "status": "ok",
-      "fetched": 72,
-      "new": 3,
-      "seconds": 0.5
+      "fetched": 71,
+      "new": 0,
+      "seconds": 0.4
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -58,7 +58,7 @@
       "status": "ok",
       "fetched": 2,
       "new": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -82,7 +82,7 @@
       "status": "ok",
       "fetched": 3,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -93,45 +93,11 @@
       "seconds": 0.0
     }
   },
-  "new_items": [
-    {
-      "id": "cisa_kev:4236dec1ac497b58",
-      "source": "cisa_kev",
-      "type": "security",
-      "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-      "date": "2026-12-17",
-      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-      "ai_related": false,
-      "first_seen": "2026-12-17T21:08:43+00:00"
-    },
-    {
-      "id": "cisa_kev:84d442e7391af97a",
-      "source": "cisa_kev",
-      "type": "security",
-      "title": "CVE-2026-154269: Drupal Core",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-      "date": "2026-12-17",
-      "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-      "ai_related": false,
-      "first_seen": "2026-12-17T21:08:43+00:00"
-    },
-    {
-      "id": "cisa_kev:2785f3de21858027",
-      "source": "cisa_kev",
-      "type": "security",
-      "title": "CVE-2026-133146: Ping Identity PingAM",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "date": "2026-12-17",
-      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
-      "ai_related": false,
-      "first_seen": "2026-12-17T21:08:43+00:00"
-    }
-  ],
+  "new_items": [],
   "totals": {
     "sources_ok": 9,
     "sources": 11,
-    "new": 3,
+    "new": 0,
     "store": 469
   }
 }

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-19T15:50:14+00:00",
+  "run_at": "2026-12-19T19:45:33+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 1,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -42,7 +42,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -50,7 +50,7 @@
       "status": "ok",
       "fetched": 75,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.5
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -58,7 +58,7 @@
       "status": "ok",
       "fetched": 2,
       "new": 0,
-      "seconds": 1.9
+      "seconds": 2.2
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -82,7 +82,7 @@
       "status": "ok",
       "fetched": 3,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.5
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",

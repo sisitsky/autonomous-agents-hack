@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-21T05:20:36+00:00",
+  "run_at": "2026-12-21T14:56:34+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.4
+      "seconds": 0.1
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -42,7 +42,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -50,7 +50,7 @@
       "status": "ok",
       "fetched": 71,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -58,7 +58,7 @@
       "status": "ok",
       "fetched": 2,
       "new": 0,
-      "seconds": 2.2
+      "seconds": 1.2
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -66,14 +66,14 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.7
+      "seconds": 0.5
     },
     "arxiv": {
       "name": "arXiv",
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 6,
+      "new": 0,
       "seconds": 0.4
     },
     "edgar": {
@@ -82,7 +82,7 @@
       "status": "ok",
       "fetched": 3,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 1.0
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -93,72 +93,11 @@
       "seconds": 0.0
     }
   },
-  "new_items": [
-    {
-      "id": "arxiv:b6974e5bac485490",
-      "source": "arxiv",
-      "type": "research",
-      "title": "A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs",
-      "url": "http://arxiv.org/abs/2612.30741v1",
-      "date": "2026-12-18",
-      "summary": "Quality Estimation (QE) aims to provide an estimated quality score alongside a model's output. Prior work has shown that self-evaluating, model-intrinsic QE methods can be more robust in out-of-domain settings than a general external evaluator. In this work, we propose TokenGauge, a model-intrinsic QE head trained on top of a frozen language model. TokenGauge operates at the token level: it takes the model's last hidden state together with the unembedding vector of a candidate token, and predicts whether that token is the correct next output token, yielding a per-token quality score. The head is trained on the same next-token prediction data that the base model was trained on, which makes its scores reflect the actual knowledge of the underlying language model. We find that TokenGauge corr",
-      "first_seen": "2026-12-21T05:20:36+00:00"
-    },
-    {
-      "id": "arxiv:7271c2e65d373a56",
-      "source": "arxiv",
-      "type": "research",
-      "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
-      "url": "http://arxiv.org/abs/2612.30548v1",
-      "date": "2026-12-18",
-      "summary": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-design automation, especially hardware description language (HDL) generation. Yet the key challenge extends beyond code generation: designs must also be reliable, synthesizable, and secure. In cryptographic circuits, even small implementation differences can introduce unintended information leakage through side channels, including in designs intended to be protected. We present an AI-powered EDA framework that generates synthesized gate-level netlists for com",
-      "first_seen": "2026-12-21T05:20:36+00:00"
-    },
-    {
-      "id": "arxiv:a7f9163f1949b7a0",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Agent-Agnostic Inference",
-      "url": "http://arxiv.org/abs/2612.30056v1",
-      "date": "2026-12-18",
-      "summary": "AI agents, particularly those powered by large language models (LLMs), are increasingly used to analyze data in scientific research. Delegating scientific investigations to AI agents introduces two fundamental challenges: systematic bias in how agents conduct and report analyses, and the difficulty of quantifying uncertainty arising from both data variation and variation in agents' analytical decisions. We introduce agent-agnostic inference, a framework for obtaining statistical guarantees that hold uniformly over agents and prespecified prompts. For randomized experiments, we develop an agentic randomization test that repeats the entire agentic investigation under treatment assignments independently drawn from the experimental design and ranks the resulting reports using a prespecified sc",
-      "first_seen": "2026-12-21T05:20:36+00:00"
-    },
-    {
-      "id": "arxiv:9a2d50b353779898",
-      "source": "arxiv",
-      "type": "research",
-      "title": "ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving",
-      "url": "http://arxiv.org/abs/2612.29987v1",
-      "date": "2026-12-18",
-      "summary": "Retrieval-augmented generation (RAG) has recently been introduced to enhance the reasoning ability of vision-language models (VLMs) for autonomous driving (AD) by incorporating external driving knowledge. However, existing RAG-based AD systems typically perform retrieval indiscriminately, assuming that external knowledge is always beneficial. This assumption does not always hold. RAG can be redundant in simple scenarios and may even introduce misleading information when retrieval is imperfect, leading to extra latency and hallucinated reasoning. To address this limitation, we propose ARDrive, a RAG-aware driving framework that formulates retrieval usage as a learnable, context-dependent decision rather than a fixed inference procedure. ARDrive introduces a learnable [RAG] token as a dynami",
-      "first_seen": "2026-12-21T05:20:36+00:00"
-    },
-    {
-      "id": "arxiv:69ec4e5ff33cd563",
-      "source": "arxiv",
-      "type": "research",
-      "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
-      "url": "http://arxiv.org/abs/2612.29683v1",
-      "date": "2026-12-17",
-      "summary": "The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent's interpretation of contextual information, manipulating this information can induce contextually inappropriate tool invocations (tool hijacking). In agentic autonomous driving, untrusted environmental information (e.g., text on roadside displays) can manipulate driving agents into invoking safety-critical tools. In this work, we investigate tool hijacking in autonomous driving through indirect prompt injection, whereby adversarial environmental i",
-      "first_seen": "2026-12-21T05:20:36+00:00"
-    },
-    {
-      "id": "arxiv:05d4538aa1956d55",
-      "source": "arxiv",
-      "type": "research",
-      "title": "Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases",
-      "url": "http://arxiv.org/abs/2612.29676v1",
-      "date": "2026-12-17",
-      "summary": "Developers are increasingly relying on large language models (LLMs) to generate code. Existing research indicates that LLMs are prone to hallucinating nonexistent package names. This creates a potential supply chain attack: attackers can register these names on public package registries (such as PyPI) and hijack code generated by an LLM. Although model providers frequently release model updates, it remains unclear whether newer releases produce fewer such package hallucinations than older ones. In this paper, we investigate package hallucination across different model releases through a two-part analysis. First, we review nine related studies, summarizing their evaluation methodologies and synthesizing their agreements and disagreements regarding package hallucination. We find that due to ",
-      "first_seen": "2026-12-21T05:20:36+00:00"
-    }
-  ],
+  "new_items": [],
   "totals": {
     "sources_ok": 9,
     "sources": 11,
-    "new": 6,
+    "new": 0,
     "store": 493
   }
 }

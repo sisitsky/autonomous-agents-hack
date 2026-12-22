@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-21T22:31:18+00:00",
+  "run_at": "2026-12-22T03:50:57+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.1
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.5
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.0
+      "seconds": 0.4
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -42,7 +42,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     "cisa_kev": {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -50,14 +50,14 @@
       "status": "ok",
       "fetched": 71,
       "new": 0,
-      "seconds": 0.6
+      "seconds": 0.2
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
       "category": "security",
       "status": "ok",
-      "fetched": 2,
-      "new": 0,
+      "fetched": 4,
+      "new": 2,
       "seconds": 1.7
     },
     "mitre_atlas": {
@@ -73,17 +73,16 @@
       "category": "research",
       "status": "ok",
       "fetched": 15,
-      "new": 0,
-      "seconds": 0.5
+      "new": 6,
+      "seconds": 0.7
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
       "category": "disclosure",
-      "status": "error",
-      "error": "HTTP Error 500: Internal Server Error",
-      "fetched": 0,
+      "status": "ok",
+      "fetched": 3,
       "new": 0,
-      "seconds": 0.3
+      "seconds": 0.8
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -94,11 +93,96 @@
       "seconds": 0.0
     }
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "id": "github_advisories:945ece93578b7574",
+      "source": "github_advisories",
+      "type": "security",
+      "title": "GHSA-p9cj-vqc4-6qf6: Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+      "url": "https://github.com/advisories/GHSA-p9cj-vqc4-6qf6",
+      "date": "2026-12-06",
+      "summary": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories that are never unloaded, exhausting host or GPU memory and, with trust_remote_code enabled, executing chosen repository code.",
+      "package": "transformers",
+      "severity": "high",
+      "first_seen": "2026-12-22T03:50:57+00:00"
+    },
+    {
+      "id": "github_advisories:fbe77140ace343cf",
+      "source": "github_advisories",
+      "type": "security",
+      "title": "GHSA-4cx6-qfwr-9vfq: Gradio run-history endpoints can use the operator's Hugging Face token through a forged Host header",
+      "url": "https://github.com/advisories/GHSA-4cx6-qfwr-9vfq",
+      "date": "2026-11-23",
+      "summary": "Gradio 6.27.0 before 6.32.0 contains an authentication bypass vulnerability in gradio/history.py that allows remote unauthenticated attackers to use the operator's locally saved Hugging Face token by sending a forged Host: localhost header. When ssr_mode is enabled, requests proxied through the local Node SSR server pass the loopback check, letting attackers call run history endpoints to list buckets, read records and assets, and write buckets under the operator's account.",
+      "package": "gradio",
+      "severity": "high",
+      "first_seen": "2026-12-22T03:50:57+00:00"
+    },
+    {
+      "id": "arxiv:353e54c00f152272",
+      "source": "arxiv",
+      "type": "research",
+      "title": "COMPASS: A Human-in-the-Loop Framework for Academic Advising in Computing",
+      "url": "http://arxiv.org/abs/2612.32342v1",
+      "date": "2026-12-19",
+      "summary": "Large language models (LLMs) are increasingly used by students and academic advisors to answer questions about career paths, courses, etc. Deploying LLMs directly into an academic advising setting, however, comes with its fair share of challenges such as privacy risks, weak generalization, hallucinations, and responses that are not grounded in source material or factual evidence. To address these challenges, we introduce COMPASS: COMPuting Academic Support for Student Advising, a novel privacy-preserving human-in-the-loop framework for academic advising in computing. We build an English benchmark of question and answer pairs grounded in trusted advising FAQs, and have human annotators evaluate model answers on a subset of its test questions. We then perform supervised fine-tuning combined ",
+      "first_seen": "2026-12-22T03:50:57+00:00"
+    },
+    {
+      "id": "arxiv:3d61eb6ca43c83e1",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services",
+      "url": "http://arxiv.org/abs/2612.32338v1",
+      "date": "2026-12-19",
+      "summary": "System prompts play a critical role in guiding the behavior of large language models (LLMs), yet they remain highly vulnerable to prompt leakage attacks that attempt to extract hidden instructions. Existing defense methods, such as defensive prompting and output filtering, typically rely on direct access to system prompts, which is impractical in many real-world scenarios, particularly in third-party LLM services and emerging prompt marketplaces where prompts are proprietary and inaccessible. To address this limitation, we propose Surrogate-based Filtering with Leak Guards (SurF-Guard), a defense framework that protects system prompts without requiring prompt visibility. The framework leverages a pool of surrogate prompts to simulate interactions with user queries and detect potential prom",
+      "first_seen": "2026-12-22T03:50:57+00:00"
+    },
+    {
+      "id": "arxiv:d42fbeb41b47f754",
+      "source": "arxiv",
+      "type": "research",
+      "title": "FoRSE: Foreground-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs",
+      "url": "http://arxiv.org/abs/2612.32055v1",
+      "date": "2026-12-19",
+      "summary": "Video Large Language Models (Video-LLMs) reliably recognize objects and scenes. Yet they often suffer from temporal hallucinations: they assert temporal information, such as the order or direction of events, that is not sup- ported by the video. Existing training-free approaches ei- ther amplify per-frame salient evidence or contrast predic- tions with those from temporally corrupted videos. They implicitly assume that directing the model to the right re- gions recovers the correct temporal decision. However, at- tending to the right regions in a single frame does not au- tomatically transfer to temporal understanding. Our diag- nostics show that the final decoding stage has limited abil- ity to retain inter-frame temporal evidence. Analyzing this failure further, we find that the represen",
+      "first_seen": "2026-12-22T03:50:57+00:00"
+    },
+    {
+      "id": "arxiv:88852ec042763fff",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Prompt Injection That Survives Recovery in LLM Agents",
+      "url": "http://arxiv.org/abs/2612.31782v1",
+      "date": "2026-12-19",
+      "summary": "Prompt injection is unlikely to be fully prevented, so agent deployments increasingly rely on detecting a compromise and then recovering from it, by clearing the conversation, asking the agent to repair its own actions, undoing logged tool calls, or restoring a snapshot. Existing evaluations of recovery assume an attacker who does not plan for cleanup. We study recovery-aware prompt injection, in which the attacker places harm where a given recovery strategy cannot reach, such as dormant scheduled effects, re-infection carriers, hijacked remediation, and effects outside the user's own state. We extend AgentDojo with 40 recovery-aware injection tasks, each paired with a naive twin, three persistent-state tools, and a clock advance that lets latent effects fire after recovery. Across three m",
+      "first_seen": "2026-12-22T03:50:57+00:00"
+    },
+    {
+      "id": "arxiv:a91e5ac46f076711",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
+      "url": "http://arxiv.org/abs/2612.31653v1",
+      "date": "2026-12-18",
+      "summary": "Idiomatic expressions pose a persistent challenge in machine translation due to their non-compositional semantics, cultural grounding and contextual dependence. Despite recent advances in large language models (LLMs), idiomatic translation remains underexplored in under-resourced languages such as Bangla. We introduce the Bangla Idiom Translation Corpus (BIT-Corpus), a human-centered, difficulty-stratified benchmark for Bangla-to-English idiom translation, comprising 2,023 contextualized entries with 12,138 human annotations, including 6,069 independent English translations and 6,069 difficulty judgments, complemented by 2,023 human-written Romanized Bangla sentences and 2,023 native-speaker-verified Chittagonian dialect sentences. We evaluate eight LLMs across eight prompting strategies a",
+      "first_seen": "2026-12-22T03:50:57+00:00"
+    },
+    {
+      "id": "arxiv:945a3c02e786917d",
+      "source": "arxiv",
+      "type": "research",
+      "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
+      "url": "http://arxiv.org/abs/2612.31553v1",
+      "date": "2026-12-18",
+      "summary": "Prompt-injection guards are deployed at an operating point, usually a target false-positive rate (FPR) such as 1%, and split conformal calibration can turn that target into a finite-sample guarantee. The guarantee assumes that deployment traffic is exchangeable with the builder's calibration data, which is rarely true. We ask whether the promise survives deployment, whether an operator can restore it from their own unlabelled traffic, and what an attacker who can write to that traffic can do. In a leave-one-source-out study over 11 populations from 10 public datasets (about 18,000 prompts, emails and jailbreaks), four detectors from TF-IDF to a deployed DeBERTa guard, and ten threshold rules, pooled conformal thresholds meet a 1% target in distribution but block 35-66% of unseen role-play ",
+      "first_seen": "2026-12-22T03:50:57+00:00"
+    }
+  ],
   "totals": {
-    "sources_ok": 8,
+    "sources_ok": 9,
     "sources": 11,
-    "new": 0,
-    "store": 493
+    "new": 8,
+    "store": 501
   }
 }

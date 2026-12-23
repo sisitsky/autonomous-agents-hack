@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-22T19:12:06+00:00",
+  "run_at": "2026-12-23T00:23:03+00:00",
   "window_days": 30,
   "sources": {
     "federal_register": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "fetched": 20,
       "new": 0,
-      "seconds": 0.5
+      "seconds": 0.3
     },
     "regulations_gov": {
       "name": "Regulations.gov",
@@ -17,7 +17,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "congress_gov": {
       "name": "Congress.gov",
@@ -26,7 +26,7 @@
       "error": "HTTP Error 403: Forbidden",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.3
     },
     "sec_press": {
       "name": "SEC press releases",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 0,
       "new": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     "cfpb": {
       "name": "CFPB newsroom",
@@ -49,8 +49,8 @@
       "category": "security",
       "status": "ok",
       "fetched": 73,
-      "new": 2,
-      "seconds": 0.2
+      "new": 0,
+      "seconds": 0.3
     },
     "github_advisories": {
       "name": "GitHub Security Advisories",
@@ -58,7 +58,7 @@
       "status": "ok",
       "fetched": 4,
       "new": 0,
-      "seconds": 2.9
+      "seconds": 1.9
     },
     "mitre_atlas": {
       "name": "MITRE ATLAS case studies",
@@ -66,7 +66,7 @@
       "status": "ok",
       "fetched": 25,
       "new": 0,
-      "seconds": 0.8
+      "seconds": 0.5
     },
     "arxiv": {
       "name": "arXiv",
@@ -74,7 +74,7 @@
       "status": "ok",
       "fetched": 15,
       "new": 0,
-      "seconds": 1.5
+      "seconds": 7.0
     },
     "edgar": {
       "name": "SEC EDGAR full-text search",
@@ -82,7 +82,7 @@
       "status": "ok",
       "fetched": 3,
       "new": 0,
-      "seconds": 0.9
+      "seconds": 0.7
     },
     "manual": {
       "name": "Manual evidence (data/incidents/)",
@@ -93,34 +93,11 @@
       "seconds": 0.0
     }
   },
-  "new_items": [
-    {
-      "id": "cisa_kev:71803fc4a84636bf",
-      "source": "cisa_kev",
-      "type": "security",
-      "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "date": "2026-12-22",
-      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
-      "ai_related": true,
-      "first_seen": "2026-12-22T19:12:06+00:00"
-    },
-    {
-      "id": "cisa_kev:e09d1faca7e37d68",
-      "source": "cisa_kev",
-      "type": "security",
-      "title": "CVE-2026-145459: Apple iOS and iPadOS",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-      "date": "2026-12-22",
-      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-      "ai_related": false,
-      "first_seen": "2026-12-22T19:12:06+00:00"
-    }
-  ],
+  "new_items": [],
   "totals": {
     "sources_ok": 9,
     "sources": 11,
-    "new": 2,
+    "new": 0,
     "store": 517
   }
 }
